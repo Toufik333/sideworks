@@ -1,0 +1,122 @@
+{
+  "id": "everyday_life_27",
+  "slug": "27_a_household_emergency",
+  "title": "A Household Emergency",
+  "category": "Everyday Life",
+  "category_slug": "everyday_life",
+  "book_page": 33,
+  "pdf_page": 41,
+  "speakers": [
+    "Alex",
+    "Maria",
+    "Plumber"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Plumber",
+        "text": "What seems to be the trouble?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Look, there's an inch of water on the floor.  What a mess!"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Can you fix it?"
+      },
+      {
+        "speaker": "Plumber",
+        "text": "No sweat."
+      },
+      {
+        "speaker": "Plumber",
+        "text": "Where's the main water valve?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "The what?"
+      },
+      {
+        "speaker": "Plumber",
+        "text": "Do you know where I can cut off the water?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I think it's in the closet."
+      },
+      {
+        "speaker": "Alex",
+        "text": "What shall I do about all the water on the floor?"
+      },
+      {
+        "speaker": "Plumber",
+        "text": "Tell the manager to call a carpet cleaning service."
+      },
+      {
+        "speaker": "Alex",
+        "text": "How much is this going to cost?"
+      },
+      {
+        "speaker": "Plumber",
+        "text": "I'm pretty sure the apartment owners will cover it, Plumber as long as you didn't cause the problem yourself."
+      },
+      {
+        "speaker": "Alex",
+        "text": "How could I?  I've been out of town for weeks."
+      },
+      {
+        "speaker": "Alex",
+        "text": "What a way to end my trip!"
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 10,
+    "turns": [
+      {
+        "speaker": "Plumber",
+        "text": "What seems to be the trouble?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Look, there's an inch of water on the floor.  What a mess!  Can you fix it?"
+      },
+      {
+        "speaker": "Plumber",
+        "text": "No sweat.  Where's the main water valve?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "The what?"
+      },
+      {
+        "speaker": "Plumber",
+        "text": "Do you know where I can cut off the water?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I think it's in the closet.  What shall I do about all the water on the floor?"
+      },
+      {
+        "speaker": "Plumber",
+        "text": "Tell the manager to call a carpet cleaning service."
+      },
+      {
+        "speaker": "Maria",
+        "text": "How much is this going to cost?"
+      },
+      {
+        "speaker": "Plumber",
+        "text": "I'm pretty sure the apartment owners will cover it, Plumber as long as you didn't cause the problem yourself."
+      },
+      {
+        "speaker": "Maria",
+        "text": "How could I?  I've been out of town for weeks.  What a way to end my trip!"
+      }
+    ]
+  }
+}

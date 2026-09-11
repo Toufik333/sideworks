@@ -1,0 +1,162 @@
+{
+  "id": "business_15",
+  "slug": "15_a_business_lunch",
+  "title": "A Business Lunch",
+  "category": "Business",
+  "category_slug": "business",
+  "book_page": 21,
+  "pdf_page": 29,
+  "speakers": [
+    "Alex",
+    "Colleague",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 18,
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "How did you know my uncle?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "Thomas and I founded a small company specializing in fine wines and foods."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "We worked together for about six years."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "He took care of finances, and I handled marketing and sales."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "He was a delight to work with."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I didn't realize that he lived on the West Coast for six years."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "He didn't.  We met in Chicago."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "As the company grew, I moved to California to be closer to our distributors."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "He eventually moved to Atlanta, as you know."
+      },
+      {
+        "speaker": "Alex",
+        "text": "How is the company doing?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "Very well, thank you."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "When Thomas became ill, he sold his shares of the company."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "So, what brings you to the States?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "My uncle wanted me to see the places in America that he loved."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'll receive an inheritance once I complete this trip and return to Atlanta."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "Interesting.  Before you leave San Francisco, be sure you see the Golden Gate Bridge, Chinatown, and Sausalito."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I've already been to Chinatown.  I was just about to go see the bridge."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Well, thanks for lunch.  It was a pleasure meeting you."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 16,
+    "turns": [
+      {
+        "speaker": "Maria",
+        "text": "How did you know my aunt?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "Stephanie and I founded a small company specializing in fine wines and foods."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "We worked together for about six years."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "She took care of finances, and I handled marketing and sales.  She was a delight to work with."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I didn't realize that she lived on the West Coast for six years."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "She didn't.  We met in Chicago."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "As the company grew, I moved to California to be closer to our distributors."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "She eventually moved to Atlanta, as you know."
+      },
+      {
+        "speaker": "Maria",
+        "text": "How is the company doing?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "Very well, thank you.  When Stephanie became ill, she sold her shares of the company."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "So, what brings you to the States?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "My aunt wanted me to see the places in America that she loved."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I'll receive an inheritance once I complete this trip and return to Atlanta."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "Interesting.  Before you leave San Francisco, be sure you see the Golden Gate bridge, Chinatown, and Sausalito."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I've already been to Chinatown.  I was just about to go see the bridge."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Well, thanks for lunch.  It was a pleasure meeting you."
+      }
+    ]
+  }
+}

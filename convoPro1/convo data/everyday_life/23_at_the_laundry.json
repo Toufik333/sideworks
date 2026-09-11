@@ -1,0 +1,135 @@
+{
+  "id": "everyday_life_23",
+  "slug": "23_at_the_laundry",
+  "title": "At the Laundry",
+  "category": "Everyday Life",
+  "category_slug": "everyday_life",
+  "book_page": 29,
+  "pdf_page": 37,
+  "speakers": [
+    "1st Neighbor",
+    "2nd Neighbor",
+    "Alex",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "How does this washing machine work?"
+      },
+      {
+        "speaker": "1st Neighbor",
+        "text": "You have to put four quarters in the slot, then add the detergent."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I don't have any change.  Where can I get some?"
+      },
+      {
+        "speaker": "1st Neighbor",
+        "text": "There's a coin machine over there.  It takes dollar bills."
+      },
+      {
+        "speaker": "2nd Neighbor",
+        "text": "Do you have any detergent?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Oh, no!  I forgot to buy some at the supermarket."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Can I borrow a cup?"
+      },
+      {
+        "speaker": "2nd Neighbor",
+        "text": "Sure.  Take as much as you need."
+      },
+      {
+        "speaker": "1st Neighbor",
+        "text": "I've finished using the dryer, and there's still some time left if you want to dry your clothes."
+      },
+      {
+        "speaker": "Alex",
+        "text": "That's very kind.  Thanks a lot."
+      },
+      {
+        "speaker": "1st Neighbor",
+        "text": "Don't mention it.  Here's my business card if you need anything for yourself or your apartment."
+      },
+      {
+        "speaker": "1st Neighbor",
+        "text": "I manage a department store in the mall."
+      },
+      {
+        "speaker": "1st Neighbor",
+        "text": "We're having a big sale this week.  Why don't you stop by sometime?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Thank you.  I'll try to."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 13,
+    "turns": [
+      {
+        "speaker": "Maria",
+        "text": "How does this washing machine work?"
+      },
+      {
+        "speaker": "1st Neighbor",
+        "text": "You have to put four quarters in the slot, then add the detergent."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I don't have any change.  Where can I get some?"
+      },
+      {
+        "speaker": "1st Neighbor",
+        "text": "There's a coin machine over there.  It takes dollar bills."
+      },
+      {
+        "speaker": "2nd Neighbor",
+        "text": "Do you have any detergent?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Oh, no!  I forgot to buy some at the supermarket.  Can I borrow a cup?"
+      },
+      {
+        "speaker": "2nd Neighbor",
+        "text": "Sure.  Take as much as you need."
+      },
+      {
+        "speaker": "1st Neighbor",
+        "text": "I've finished using the dryer, and there's still some time left if you want to dry your clothes."
+      },
+      {
+        "speaker": "Maria",
+        "text": "That's very kind.  Thanks a lot."
+      },
+      {
+        "speaker": "1st Neighbor",
+        "text": "Don't mention it.  Here's my business card if you need anything for yourself or your apartment."
+      },
+      {
+        "speaker": "1st Neighbor",
+        "text": "I manage a department store in the mall."
+      },
+      {
+        "speaker": "1st Neighbor",
+        "text": "We're having a big sale this week.  Why don't you stop by sometime?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Thank you.  I'll try to."
+      }
+    ]
+  }
+}

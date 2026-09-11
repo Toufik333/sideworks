@@ -1,0 +1,144 @@
+{
+  "id": "everyday_life_22",
+  "slug": "22_shopping_for_groceries",
+  "title": "Shopping for Groceries",
+  "category": "Everyday Life",
+  "category_slug": "everyday_life",
+  "book_page": 28,
+  "pdf_page": 36,
+  "speakers": [
+    "Alex",
+    "Baker",
+    "Butcher",
+    "Maria",
+    "Prod. Clerk"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 15,
+    "turns": [
+      {
+        "speaker": "Prod. Clerk",
+        "text": "Good morning.  Can I weigh those for you?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes.  And how much are the tomatoes?"
+      },
+      {
+        "speaker": "Prod. Clerk",
+        "text": "Eighty cents a pound.  How many would you like?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Three will be enough.  I also want this head of lettuce."
+      },
+      {
+        "speaker": "Alex",
+        "text": "How much do I owe you?"
+      },
+      {
+        "speaker": "Prod. Clerk",
+        "text": "Oh, you don't pay here.  You pay at the checkout counter when you leave."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Sorry about that."
+      },
+      {
+        "speaker": "Butcher",
+        "text": "Can I help you?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'd like a chicken, please."
+      },
+      {
+        "speaker": "Butcher",
+        "text": "Would you like it whole or cut up?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "A whole fryer please.  I'll cut it up myself.  Thanks."
+      },
+      {
+        "speaker": "Baker",
+        "text": "Yes, sir?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'd like a loaf of bread, please."
+      },
+      {
+        "speaker": "Baker",
+        "text": "Do you want rye, whole wheat, or white bread?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'll take the rye bread."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Prod. Clerk",
+        "text": "Good morning.  Can I weigh those for you?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes.  And how much are the tomatoes?"
+      },
+      {
+        "speaker": "Prod. Clerk",
+        "text": "Eighty cents a pound.  How many would you like?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Three will be enough.  I also want this head of lettuce.  How much do I owe you?"
+      },
+      {
+        "speaker": "Prod. Clerk",
+        "text": "Oh, you don't pay here.  You pay at the checkout counter when you leave."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Sorry about that."
+      },
+      {
+        "speaker": "Butcher",
+        "text": "Can I help you?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I'd like a chicken, please."
+      },
+      {
+        "speaker": "Butcher",
+        "text": "Would you like it whole or cut up?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "A whole fryer please.  I'll cut it up myself.  Thanks."
+      },
+      {
+        "speaker": "Baker",
+        "text": "Yes, ma'am?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I'd like a loaf of bread, please."
+      },
+      {
+        "speaker": "Baker",
+        "text": "Do you want rye, whole wheat, or white bread?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I'll take the rye bread."
+      }
+    ]
+  }
+}

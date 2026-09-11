@@ -1,0 +1,142 @@
+{
+  "id": "business_10",
+  "slug": "10_meeting_an_attorney",
+  "title": "Meeting an Attorney",
+  "category": "Business",
+  "category_slug": "business",
+  "book_page": 16,
+  "pdf_page": 24,
+  "speakers": [
+    "Alex",
+    "Maria",
+    "Mr. Young"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 15,
+    "turns": [
+      {
+        "speaker": "Mr. Young",
+        "text": "Your Uncle Thomas was a fine man.  He certainly thought a lot of you."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "As you may know, he had no direct descendants,  so he wanted to leave you the bulk of his estate."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I can't believe it.  He didn't come home to visit very often."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Well, it's right here in his will."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "You can claim your inheritance as soon as you meet the stated requirements."
+      },
+      {
+        "speaker": "Alex",
+        "text": "What requirements?"
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "After immigrating to the U.S., your uncle fell in love with his adopted country."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "He was especially fond of Atlanta, Washington, Chicago, and San Francisco."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "He wanted you to visit some of the places that he enjoyed so much."
+      },
+      {
+        "speaker": "Alex",
+        "text": "That seems easy enough.  Anything else?"
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Here are sealed envelopes with instructions about each place."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "When you arrive in Washington, for example, open that one.  Then you'll know what to do."
+      },
+      {
+        "speaker": "Alex",
+        "text": "This is all very strange."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Yes, it's strange, but worth the trouble, I think."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "When you finish your \"treasure hunt\" and return to Atlanta, I'll give you your check."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Mr. Young",
+        "text": "Your Aunt Stephanie was a fine lady.  She certainly thought a lot of you."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "As you may know, she had no direct descendants,  so she wanted to leave you the bulk of her estate."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I can't believe it.  She didn't come home to visit very often."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Well, it's right here in her will.  You can claim your inheritance as soon as you meet the stated requirements."
+      },
+      {
+        "speaker": "Maria",
+        "text": "What requirements?"
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "After immigrating to the U.S., your aunt fell in love with her adopted country."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "She was especially fond of Atlanta, Washington, Chicago, and San Francisco."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "She wanted you to visit some of the places that she enjoyed so much."
+      },
+      {
+        "speaker": "Maria",
+        "text": "That seems easy enough.  Anything else?"
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Here are sealed envelopes with instructions about each place."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "When you arrive in Washington, for example, open that one.  Then you'll know what to do."
+      },
+      {
+        "speaker": "Maria",
+        "text": "This is all very strange."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Yes, it's strange, but worth the trouble, I think."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "When you finish your \"treasure hunt\" and return to Atlanta, I'll give you your check."
+      }
+    ]
+  }
+}

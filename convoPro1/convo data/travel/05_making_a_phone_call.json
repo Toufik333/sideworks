@@ -1,0 +1,102 @@
+{
+  "id": "travel_05",
+  "slug": "05_making_a_phone_call",
+  "title": "Making a Phone Call",
+  "category": "Travel",
+  "category_slug": "travel",
+  "book_page": 11,
+  "pdf_page": 19,
+  "speakers": [
+    "Alex",
+    "Maria",
+    "Operator"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 10,
+    "turns": [
+      {
+        "speaker": "Operator",
+        "text": "How may I help you?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'd like to make an international call, please."
+      },
+      {
+        "speaker": "Operator",
+        "text": "You can dial directly from your room if you like."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'm sorry, I don't understand what to do."
+      },
+      {
+        "speaker": "Operator",
+        "text": "Just hang up, then dial 011, your country and city codes, and your number."
+      },
+      {
+        "speaker": "Alex",
+        "text": "O.K.  Thanks for your help."
+      },
+      {
+        "speaker": "Operator",
+        "text": "You're welcome.  Would you like to charge the call to your room or pay with a credit card?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "To my room."
+      },
+      {
+        "speaker": "Operator",
+        "text": "All right.  I'll take care of it for you."
+      },
+      {
+        "speaker": "Operator",
+        "text": "Have a nice evening."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 9,
+    "turns": [
+      {
+        "speaker": "Operator",
+        "text": "How may I help you?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I'd like to make an international call, please."
+      },
+      {
+        "speaker": "Operator",
+        "text": "You can dial directly from your room if you like."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I'm sorry, I don't understand what to do."
+      },
+      {
+        "speaker": "Operator",
+        "text": "Just hang up, then dial 011, your country and city codes, and your number."
+      },
+      {
+        "speaker": "Maria",
+        "text": "O.K.  Thanks for your help."
+      },
+      {
+        "speaker": "Operator",
+        "text": "You're welcome.  Would you like to charge the call to your room or pay with a credit card?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "To my room."
+      },
+      {
+        "speaker": "Operator",
+        "text": "All right.  I'll take care of it for you.  Have a nice evening."
+      }
+    ]
+  }
+}

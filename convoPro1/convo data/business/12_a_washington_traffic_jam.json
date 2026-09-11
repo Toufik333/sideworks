@@ -1,0 +1,113 @@
+{
+  "id": "business_12",
+  "slug": "12_a_washington_traffic_jam",
+  "title": "A Washington Traffic Jam",
+  "category": "Business",
+  "category_slug": "business",
+  "book_page": 18,
+  "pdf_page": 26,
+  "speakers": [
+    "Alex",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 11,
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "\"My years in Washington, D.C. taught me so much about American history."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I therefore instruct my nephew to do the following while he is in Washington:"
+      },
+      {
+        "speaker": "Alex",
+        "text": "1.  Visit Georgetown where I lived a number of years ago as a student."
+      },
+      {
+        "speaker": "Alex",
+        "text": "2.  Have dinner at Antonio's, my favorite Italian restaurant."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Request a menu and bring back a copy of the check as proof."
+      },
+      {
+        "speaker": "Alex",
+        "text": "3.  Visit the Smithsonian Institution.  Take a picture of Lindbergh's 'Spirit of St. Louis.'"
+      },
+      {
+        "speaker": "Alex",
+        "text": "4.  Visit the National Archives to view the Declaration of Independence and the Bill of Rights."
+      },
+      {
+        "speaker": "Alex",
+        "text": "5.  Drive through the National Arboretum, Washington's best-kept secret."
+      },
+      {
+        "speaker": "Alex",
+        "text": "6.  Finish by visiting the Lincoln Memorial and the U.S. Capitol."
+      },
+      {
+        "speaker": "Alex",
+        "text": "While I do not expect my nephew to prove that he visited all the places I have listed, I assume that he will follow my wishes."
+      },
+      {
+        "speaker": "Alex",
+        "text": "My hope is that he will learn as much about the U.S. as I did when I first moved here.\""
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 11,
+    "turns": [
+      {
+        "speaker": "Maria",
+        "text": "\"My years in Washington, D.C. taught me so much about American history."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I therefore instruct my niece to do the following while she is in Washington:"
+      },
+      {
+        "speaker": "Maria",
+        "text": "1.  Visit Georgetown where I lived a number of years ago as a student."
+      },
+      {
+        "speaker": "Maria",
+        "text": "2.  Have dinner at Antonio's, my favorite Italian restaurant."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Request a menu and bring back a copy of the check as proof."
+      },
+      {
+        "speaker": "Maria",
+        "text": "3.  Visit the Smithsonian Institution.  Take a picture of Lindbergh's 'Spirit of St. Louis.'"
+      },
+      {
+        "speaker": "Maria",
+        "text": "4.  Visit the National Archives to view the Declaration of Independence and the Bill of Rights."
+      },
+      {
+        "speaker": "Maria",
+        "text": "5.  Drive through the National Arboretum, Washington's best-kept secret."
+      },
+      {
+        "speaker": "Maria",
+        "text": "6.  Finish by visiting the Lincoln Memorial and the U.S. Capitol."
+      },
+      {
+        "speaker": "Maria",
+        "text": "While I do not expect my niece to prove that she visited all the places I have listed, I assume that she will follow my wishes."
+      },
+      {
+        "speaker": "Maria",
+        "text": "My hope is that she will learn as much about the U.S. as I did when I first moved here.\""
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "everyday_life_30",
+  "slug": "30_at_the_dentists_office",
+  "title": "At the Dentist's Office",
+  "category": "Everyday Life",
+  "category_slug": "everyday_life",
+  "book_page": 36,
+  "pdf_page": 44,
+  "speakers": [
+    "Alex",
+    "Dentist",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 16,
+    "turns": [
+      {
+        "speaker": "Dentist",
+        "text": "My assistant said you have a toothache."
+      },
+      {
+        "speaker": "Dentist",
+        "text": "How long have you had it?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "For about twenty-four hours."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I've had trouble with this tooth before."
+      },
+      {
+        "speaker": "Alex",
+        "text": "My dentist at home said that it would eventually have to be removed."
+      },
+      {
+        "speaker": "Dentist",
+        "text": "Let me take a closer look."
+      },
+      {
+        "speaker": "Dentist",
+        "text": "Hmm...  I concur with your dentist.  The tooth has to come out."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Will it hurt?"
+      },
+      {
+        "speaker": "Dentist",
+        "text": "Not too much.  I'll give you some Novocaine to make the tooth numb."
+      },
+      {
+        "speaker": "Alex",
+        "text": "When will you remove it?"
+      },
+      {
+        "speaker": "Dentist",
+        "text": "It should come out right now."
+      },
+      {
+        "speaker": "Alex",
+        "text": "All right.  Go ahead."
+      },
+      {
+        "speaker": "Alex",
+        "text": "What a way to end my stay in the U.S.!"
+      },
+      {
+        "speaker": "Dentist",
+        "text": "When are you leaving?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I have to see an attorney in the morning."
+      },
+      {
+        "speaker": "Alex",
+        "text": "My flight home is late tomorrow afternoon  --  around 6 p.m."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 12,
+    "turns": [
+      {
+        "speaker": "Dentist",
+        "text": "My assistant said you have a toothache.  How long have you had it?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "For about twenty-four hours.  I've had trouble with this tooth before."
+      },
+      {
+        "speaker": "Maria",
+        "text": "My dentist at home said that it would eventually have to be removed."
+      },
+      {
+        "speaker": "Dentist",
+        "text": "Let me take a closer look."
+      },
+      {
+        "speaker": "Dentist",
+        "text": "Hmm...  I concur with your dentist.  The tooth has to come out."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Will it hurt?"
+      },
+      {
+        "speaker": "Dentist",
+        "text": "Not too much.  I'll give you some Novocaine to make the tooth numb."
+      },
+      {
+        "speaker": "Maria",
+        "text": "When will you remove it?"
+      },
+      {
+        "speaker": "Dentist",
+        "text": "It should come out right now."
+      },
+      {
+        "speaker": "Maria",
+        "text": "All right.  Go ahead.  What a way to end my stay in the U.S.!"
+      },
+      {
+        "speaker": "Dentist",
+        "text": "When are you leaving?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I have to see an attorney in the morning.  My flight home is late tomorrow afternoon  -- around 6 p.m."
+      }
+    ]
+  }
+}

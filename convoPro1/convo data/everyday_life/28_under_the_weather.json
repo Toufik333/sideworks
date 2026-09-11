@@ -1,0 +1,118 @@
+{
+  "id": "everyday_life_28",
+  "slug": "28_under_the_weather",
+  "title": "Under the Weather",
+  "category": "Everyday Life",
+  "category_slug": "everyday_life",
+  "book_page": 34,
+  "pdf_page": 42,
+  "speakers": [
+    "Alex",
+    "Maria",
+    "Nurse"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 13,
+    "turns": [
+      {
+        "speaker": "Nurse",
+        "text": "What seems to be the trouble?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I feel terrible.  I have a fever and chills."
+      },
+      {
+        "speaker": "Nurse",
+        "text": "What's your temperature?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "102 degrees."
+      },
+      {
+        "speaker": "Nurse",
+        "text": "Have you taken anything for it?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Just some aspirin."
+      },
+      {
+        "speaker": "Alex",
+        "text": "What should I do?"
+      },
+      {
+        "speaker": "Nurse",
+        "text": "I think you better see one of our doctors."
+      },
+      {
+        "speaker": "Nurse",
+        "text": "You probably have an infection."
+      },
+      {
+        "speaker": "Nurse",
+        "text": "Can you come right now?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes, I'm on my way."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I don't have any medical insurance.  Is that all right?"
+      },
+      {
+        "speaker": "Nurse",
+        "text": "Don't worry.  Our business office takes cash, personal checks, or credit cards."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 10,
+    "turns": [
+      {
+        "speaker": "Nurse",
+        "text": "What seems to be the trouble?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I feel terrible.  I have a fever and chills."
+      },
+      {
+        "speaker": "Nurse",
+        "text": "What's your temperature?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "102 degrees."
+      },
+      {
+        "speaker": "Nurse",
+        "text": "Have you taken anything for it?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Just some aspirin.  What should I do?"
+      },
+      {
+        "speaker": "Nurse",
+        "text": "I think you better see one of our doctors.  You probably have an infection."
+      },
+      {
+        "speaker": "Nurse",
+        "text": "Can you come right now?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes, I'm on my way.  I don't have any medical insurance.  Is that all right?"
+      },
+      {
+        "speaker": "Nurse",
+        "text": "Don't worry.  Our business office takes cash, personal checks, or credit cards."
+      }
+    ]
+  }
+}

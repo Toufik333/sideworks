@@ -1,0 +1,59 @@
+{
+  "id": "basics_05",
+  "slug": "05_making_friends",
+  "title": "Making Friends",
+  "category": "Basic Phrases",
+  "category_slug": "basic_phrases",
+  "book_page": 5,
+  "pdf_page": 13,
+  "sections": [
+    {
+      "subheading": "FOOD OR DRINK ANYBODY?",
+      "phrases": [
+        "Are you thirsty?",
+        "What would you like to drink?",
+        "Would you like something to drink?",
+        "No, but I'm hungry.",
+        "I'd like a beer, please.",
+        "A cup of coffee, please.",
+        "Nothing for me.",
+        "Let's go get something to eat."
+      ]
+    },
+    {
+      "subheading": "WHO'S THAT?",
+      "phrases": [
+        "Who is that?",
+        "That is the president of the company."
+      ]
+    },
+    {
+      "subheading": "TELL ME ABOUT YOU",
+      "phrases": [
+        "Are you married?",
+        "No, I'm not. (married)",
+        "No, I'm single.",
+        "Yes, and very happily.",
+        "What's it to you?",
+        "I'm just curious.",
+        "Do you have kids?",
+        "Do you have any brothers and sisters?",
+        "Yes, a daughter.",
+        "No, but I'd like to someday.",
+        "I have a younger sister.",
+        "How old are you?",
+        "Twenty-two.",
+        "I'm thirty-one years old.",
+        "I'll be seventeen next month.",
+        "Guess."
+      ]
+    },
+    {
+      "subheading": "LET'S DO THIS AGAIN",
+      "phrases": [
+        "Would you like to go out sometime?",
+        "How about tomorrow?"
+      ]
+    }
+  ]
+}

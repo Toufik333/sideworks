@@ -1,0 +1,126 @@
+{
+  "id": "everyday_life_29",
+  "slug": "29_at_the_doctors_office",
+  "title": "At the Doctor's Office",
+  "category": "Everyday Life",
+  "category_slug": "everyday_life",
+  "book_page": 35,
+  "pdf_page": 43,
+  "speakers": [
+    "Alex",
+    "Doctor",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Doctor",
+        "text": "How are you today?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Not so good.  I think I have the flu or something."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "What are your symptoms?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I have a fever, chills, and a sore throat."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "Let's take a look.  Open wide."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "Hmm, your throat is pretty red."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "How long have you had a fever?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Since last night.  It comes and goes.  What's wrong with me?"
+      },
+      {
+        "speaker": "Doctor",
+        "text": "You have some sort of bacterial infection."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "I'm going to write you a prescription."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "Take it to any drugstore, and they'll give you some pills that you'll need to take for five days."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "You should be completely well by then."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Thanks.  I sure wish I felt better."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I guess I'll go home and rest."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 11,
+    "turns": [
+      {
+        "speaker": "Doctor",
+        "text": "How are you today?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Not so good.  I think I have the flu or something."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "What are your symptoms?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I have a fever, chills, and a sore throat."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "Let's take a look.  Open wide."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "Hmm, your throat is pretty red.  How long have you had a fever?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Since last night.  It comes and goes.  What's wrong with me?"
+      },
+      {
+        "speaker": "Doctor",
+        "text": "You have some sort of bacterial infection.  I'm going to write you a prescription."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "Take it to any drugstore, and they'll give you some pills that you'll need to take for five days."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "You should be completely well by then."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Thanks.  I sure wish I felt better.  I guess I'll go home and rest."
+      }
+    ]
+  }
+}

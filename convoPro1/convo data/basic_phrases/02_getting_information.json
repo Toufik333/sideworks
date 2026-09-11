@@ -1,0 +1,53 @@
+{
+  "id": "basics_02",
+  "slug": "02_getting_information",
+  "title": "Getting Information",
+  "category": "Basic Phrases",
+  "category_slug": "basic_phrases",
+  "book_page": 2,
+  "pdf_page": 10,
+  "sections": [
+    {
+      "subheading": "EXCUSE YOURSELF",
+      "phrases": [
+        "Excuse me.",
+        "I'm sorry.",
+        "Pardon me?",
+        "Where is the post office?",
+        "It's over there."
+      ]
+    },
+    {
+      "subheading": "COPING IN ENGLISH",
+      "phrases": [
+        "What does \"windshield wiper\" mean?",
+        "It means \"....\"",
+        "What is this for?",
+        "This is for writing.",
+        "How do you say \"te quiero\" in English?",
+        "\"I love you.\"",
+        "Your English is very good.",
+        "Can you speak more slowly, please?",
+        "I don't understand.",
+        "Do you speak English?"
+      ]
+    },
+    {
+      "subheading": "LITTLE THINGS MEAN A LOT",
+      "phrases": [
+        "A little.",
+        "Sure.",
+        "Yes.",
+        "No.",
+        "I don't know.",
+        "Please.",
+        "Thank you.",
+        "You're welcome.",
+        "No problem.",
+        "OK.",
+        "By the way...",
+        "Well..."
+      ]
+    }
+  ]
+}

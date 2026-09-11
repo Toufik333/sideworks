@@ -1,0 +1,110 @@
+{
+  "id": "travel_02",
+  "slug": "02_changing_money",
+  "title": "Changing Money",
+  "category": "Travel",
+  "category_slug": "travel",
+  "book_page": 8,
+  "pdf_page": 16,
+  "speakers": [
+    "Alex",
+    "Bank Teller",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 11,
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "Hello.  I'd like to change some money into U.S. currency, please."
+      },
+      {
+        "speaker": "Bank Teller",
+        "text": "Certainly.  Do you have cash or traveler's checks?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Traveler's checks."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Here they are."
+      },
+      {
+        "speaker": "Bank Teller",
+        "text": "May I see your passport please?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Of course."
+      },
+      {
+        "speaker": "Bank Teller",
+        "text": "Let's see.  That adds up to $1,250.00."
+      },
+      {
+        "speaker": "Bank Teller",
+        "text": "Would you like it in any special denomination?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I beg your pardon?"
+      },
+      {
+        "speaker": "Bank Teller",
+        "text": "How would you like your money?  In twenties, fifties, or hundred dollar bills?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "A hundred dollars in twenties and the rest in hundred dollar bills, please."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 10,
+    "turns": [
+      {
+        "speaker": "Maria",
+        "text": "Hello.  I'd like to change some money into U.S. currency, please."
+      },
+      {
+        "speaker": "Bank Teller",
+        "text": "Certainly.  Do you have cash or traveler's checks?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Traveler's checks."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Here they are."
+      },
+      {
+        "speaker": "Bank Teller",
+        "text": "May I see your passport please?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Of course."
+      },
+      {
+        "speaker": "Bank Teller",
+        "text": "Let's see.  That adds up to $1,250.00.  Would you like it in any special denomination?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I beg your pardon?"
+      },
+      {
+        "speaker": "Bank Teller",
+        "text": "How would you like your money?  In twenties, fifties, or hundred dollar bills?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "A hundred dollars in twenties and the rest in hundred dollar bills, please."
+      }
+    ]
+  }
+}

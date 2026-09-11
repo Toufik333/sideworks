@@ -1,0 +1,136 @@
+{
+  "id": "everyday_life_26",
+  "slug": "26_a_fender_bender_in_chicago",
+  "title": "A Fender Bender in Chicago",
+  "category": "Everyday Life",
+  "category_slug": "everyday_life",
+  "book_page": 32,
+  "pdf_page": 40,
+  "speakers": [
+    "1st Motorist",
+    "2nd Motorist",
+    "Alex",
+    "Maria",
+    "Officer"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 15,
+    "turns": [
+      {
+        "speaker": "1st Motorist",
+        "text": "What the hell do you think you're doing?"
+      },
+      {
+        "speaker": "2nd Motorist",
+        "text": "Sorry, I didn't see your turn signal until it was too late to stop."
+      },
+      {
+        "speaker": "1st Motorist",
+        "text": "Hey, did you see what happened?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes, I think so.  Why?"
+      },
+      {
+        "speaker": "1st Motorist",
+        "text": "I'm going to call the police.  You can tell them what you saw."
+      },
+      {
+        "speaker": "1st Motorist",
+        "text": "This jerk ran right in to me."
+      },
+      {
+        "speaker": "1st Motorist",
+        "text": "Look at my bumper!  It'll cost $1,000 to fix."
+      },
+      {
+        "speaker": "2nd Motorist",
+        "text": "Calm down.  It was just one of those things.  I have insurance."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I really don't want to get involved.  I'm from out of town."
+      },
+      {
+        "speaker": "Officer",
+        "text": "You're a witness, right?"
+      },
+      {
+        "speaker": "Officer",
+        "text": "Can I have your name, address, and phone number?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes, I saw what happened."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Here's my passport.  I'm not an American citizen."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I've come to Chicago on business."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Here's a contact number if you need to get in touch."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 12,
+    "turns": [
+      {
+        "speaker": "1st Motorist",
+        "text": "What the hell do you think you're doing?"
+      },
+      {
+        "speaker": "2nd Motorist",
+        "text": "Sorry, I didn't see your turn signal until it was too late to stop."
+      },
+      {
+        "speaker": "1st Motorist",
+        "text": "Hey, did you see what happened?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes, I think so.  Why?"
+      },
+      {
+        "speaker": "1st Motorist",
+        "text": "I'm going to call the police.  You can tell them what you saw.  This jerk ran right in to me."
+      },
+      {
+        "speaker": "1st Motorist",
+        "text": "Look at my bumper!  It'll cost $1,000 to fix."
+      },
+      {
+        "speaker": "2nd Motorist",
+        "text": "Calm down.  It was just one of those things.  I have insurance."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I really don't want to get involved.  I'm from out of town."
+      },
+      {
+        "speaker": "Officer",
+        "text": "You're a witness, right?  Can I have your name, address, and phone number?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes, I saw what happened.  Here's my passport.  I'm not an American citizen."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I've come to Chicago on business."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Here's a contact number if you need to get in touch."
+      }
+    ]
+  }
+}

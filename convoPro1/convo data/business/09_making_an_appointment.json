@@ -1,0 +1,135 @@
+{
+  "id": "business_09",
+  "slug": "09_making_an_appointment",
+  "title": "Making an Appointment",
+  "category": "Business",
+  "category_slug": "business",
+  "book_page": 15,
+  "pdf_page": 23,
+  "speakers": [
+    "Alex",
+    "Maria",
+    "Mr. Young",
+    "Secretary"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Secretary",
+        "text": "Good morning, Haskell, Cleaver, and Young."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'd like to speak with Mr. Young, please."
+      },
+      {
+        "speaker": "Secretary",
+        "text": "Who's calling, please?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'm related to Thomas Smith."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Mr. Young asked me to get in touch when I arrived in the U.S."
+      },
+      {
+        "speaker": "Secretary",
+        "text": "Please hold."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "I'm looking forward to meeting you.  Can you come by tomorrow at 10 a.m.?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes, I think so."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Where are you located?"
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Our offices are just behind the State Capitol building."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "You can walk here from your hotel."
+      },
+      {
+        "speaker": "Alex",
+        "text": "What time should I leave the hotel?"
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Oh, maybe around 9:30.  It should only take about twenty minutes on foot."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Thanks.  I'll see you tomorrow morning."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 13,
+    "turns": [
+      {
+        "speaker": "Secretary",
+        "text": "Good morning, Haskell, Cleaver, and Young."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I'd like to speak with Mr. Young, please."
+      },
+      {
+        "speaker": "Secretary",
+        "text": "Who's calling, please?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I'm related to Stephanie Garner."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Mr. Young asked me to get in touch when I arrived in the U.S."
+      },
+      {
+        "speaker": "Secretary",
+        "text": "Please hold."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "I'm looking forward to meeting you.  Can you come by tomorrow at 10 a.m.?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes, I think so.  Where are you located?"
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Our offices are just behind the State Capitol building."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "You can walk here from your hotel."
+      },
+      {
+        "speaker": "Maria",
+        "text": "What time should I leave the hotel?"
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Oh, maybe around 9:30.  It should only take about twenty minutes on foot."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Thanks.  I'll see you tomorrow morning."
+      }
+    ]
+  }
+}

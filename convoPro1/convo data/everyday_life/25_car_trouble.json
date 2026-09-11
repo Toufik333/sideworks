@@ -1,0 +1,130 @@
+{
+  "id": "everyday_life_25",
+  "slug": "25_car_trouble",
+  "title": "Car Trouble",
+  "category": "Everyday Life",
+  "category_slug": "everyday_life",
+  "book_page": 31,
+  "pdf_page": 39,
+  "speakers": [
+    "Alex",
+    "HP Officer",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "I don't know what's wrong.  It's a rental car."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Maybe I should call the emergency number of the agency."
+      },
+      {
+        "speaker": "HP Officer",
+        "text": "Can I give you a lift to the service station at the next exit?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes, if you don't mind.  I think I'll call the rental agency there."
+      },
+      {
+        "speaker": "HP Officer",
+        "text": "I'm glad to help.  It's part of the job."
+      },
+      {
+        "speaker": "HP Officer",
+        "text": "You're not from around here are you?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "No, I'm not an American.  I'm visiting the U.S. for the first time."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I've been to Atlanta, Georgia, and now I'm on my way to your nation's capital."
+      },
+      {
+        "speaker": "HP Officer",
+        "text": "You mean Washington?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "That's right."
+      },
+      {
+        "speaker": "HP Officer",
+        "text": "I've never been there."
+      },
+      {
+        "speaker": "HP Officer",
+        "text": "I'd like to go there one day.  They say it's a lovely city."
+      },
+      {
+        "speaker": "HP Officer",
+        "text": "Hope the rest of your trip goes well!"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Thank you.  You've been very helpful."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 12,
+    "turns": [
+      {
+        "speaker": "Maria",
+        "text": "I don't know what's wrong.  It's a rental car.  Maybe I should call the emergency number of the agency."
+      },
+      {
+        "speaker": "HP Officer",
+        "text": "Can I give you a lift to the service station at the next exit?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes, if you don't mind.  I think I'll call the rental agency there."
+      },
+      {
+        "speaker": "HP Officer",
+        "text": "I'm glad to help.  It's part of the job."
+      },
+      {
+        "speaker": "HP Officer",
+        "text": "You're not from around here are you?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "No, I'm not an American.  I'm visiting the U.S. for the first time."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I've been to Atlanta, Georgia, and now I'm on my way to your nation's capital."
+      },
+      {
+        "speaker": "HP Officer",
+        "text": "You mean Washington?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "That's right."
+      },
+      {
+        "speaker": "HP Officer",
+        "text": "I've never been there.  I'd like to go there one day.  They say it's a lovely city."
+      },
+      {
+        "speaker": "HP Officer",
+        "text": "Hope the rest of your trip goes well!"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Thank you.  You've been very helpful."
+      }
+    ]
+  }
+}

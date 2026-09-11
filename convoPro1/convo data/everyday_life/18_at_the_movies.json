@@ -1,0 +1,123 @@
+{
+  "id": "everyday_life_18",
+  "slug": "18_at_the_movies",
+  "title": "At the Movies",
+  "category": "Everyday Life",
+  "category_slug": "everyday_life",
+  "book_page": 24,
+  "pdf_page": 32,
+  "speakers": [
+    "Alex",
+    "Cashier",
+    "Clerk",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 12,
+    "turns": [
+      {
+        "speaker": "Cashier",
+        "text": "How many?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "One ticket please."
+      },
+      {
+        "speaker": "Cashier",
+        "text": "That will be $6.00."
+      },
+      {
+        "speaker": "Clerk",
+        "text": "What can I get for you?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Popcorn, a Coke, and some of those chocolates there."
+      },
+      {
+        "speaker": "Clerk",
+        "text": "You mean Milk Duds?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes, that's right, a box of Milk Duds."
+      },
+      {
+        "speaker": "Clerk",
+        "text": "Do you want Classic Coke, Diet Coke, or Cherry Coke?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Uh... , Classic Coke, I think."
+      },
+      {
+        "speaker": "Clerk",
+        "text": "Would you like butter on your popcorn?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes, thank you."
+      },
+      {
+        "speaker": "Clerk",
+        "text": "Here you go.  That'll be $4.50, please."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 12,
+    "turns": [
+      {
+        "speaker": "Cashier",
+        "text": "How many?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "One ticket please."
+      },
+      {
+        "speaker": "Cashier",
+        "text": "That will be $6.00."
+      },
+      {
+        "speaker": "Clerk",
+        "text": "What can I get for you?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Popcorn, a Coke, and some of those chocolates there."
+      },
+      {
+        "speaker": "Clerk",
+        "text": "You mean Milk Duds?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes, that's right, a box of Milk Duds."
+      },
+      {
+        "speaker": "Clerk",
+        "text": "Do you want Classic Coke, Diet Coke, or Cherry Coke?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Uh... , Classic Coke, I think."
+      },
+      {
+        "speaker": "Clerk",
+        "text": "Would you like butter on your popcorn?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes, thank you."
+      },
+      {
+        "speaker": "Clerk",
+        "text": "Here you go.  That'll be $4.50, please."
+      }
+    ]
+  }
+}

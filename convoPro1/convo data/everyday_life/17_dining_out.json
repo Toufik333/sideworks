@@ -1,0 +1,151 @@
+{
+  "id": "everyday_life_17",
+  "slug": "17_dining_out",
+  "title": "Dining Out",
+  "category": "Everyday Life",
+  "category_slug": "everyday_life",
+  "book_page": 23,
+  "pdf_page": 31,
+  "speakers": [
+    "Alex",
+    "Hostess",
+    "Maria",
+    "Waiter"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 17,
+    "turns": [
+      {
+        "speaker": "Hostess",
+        "text": "Hi, will you be having lunch?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes, but I'm not very hungry."
+      },
+      {
+        "speaker": "Alex",
+        "text": "It's too hot outside."
+      },
+      {
+        "speaker": "Hostess",
+        "text": "I know what you mean.  It's a scorcher today."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'm not used to this kind of weather. I'm glad that everything is air conditioned here."
+      },
+      {
+        "speaker": "Waiter",
+        "text": "Hi, my name is Carl and I'll be serving you today."
+      },
+      {
+        "speaker": "Waiter",
+        "text": "Can I get you something to drink?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Just water, please, with ice."
+      },
+      {
+        "speaker": "Waiter",
+        "text": "Of course.  I'll be back in a moment."
+      },
+      {
+        "speaker": "Waiter",
+        "text": "Would you like to hear about our house specials?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I think I'll just have a salad, bread, and a glass of white wine."
+      },
+      {
+        "speaker": "Waiter",
+        "text": "O.K.  What kind of wine?  Our house wine is quite good."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Fine, I'll have a glass of that."
+      },
+      {
+        "speaker": "Waiter",
+        "text": "I'll be right back with your wine."
+      },
+      {
+        "speaker": "Waiter",
+        "text": "Would you like some dessert? We have a delicious chocolate cheesecake."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I don't think so.  I'm on a diet."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Just bring the check, please."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Hostess",
+        "text": "Hi, will you be having lunch?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes, but I'm not very hungry.  It's too hot outside."
+      },
+      {
+        "speaker": "Hostess",
+        "text": "I know what you mean.  It's a scorcher today."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I'm not used to this kind of weather.  I'm glad that everything is air conditioned here."
+      },
+      {
+        "speaker": "Waiter",
+        "text": "Hi, my name is Carl and I'll be serving you today.  Can I get you something to drink?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Just water, please, with ice."
+      },
+      {
+        "speaker": "Waiter",
+        "text": "Of course.  I'll be back in a moment."
+      },
+      {
+        "speaker": "Waiter",
+        "text": "Would you like to hear about our house specials?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I think I'll just have a salad, bread, and a glass of white wine."
+      },
+      {
+        "speaker": "Waiter",
+        "text": "O.K.  What kind of wine?  Our house wine is quite good."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Fine, I'll have a glass of that."
+      },
+      {
+        "speaker": "Waiter",
+        "text": "I'll be right back with your wine."
+      },
+      {
+        "speaker": "Waiter",
+        "text": "Would you like some dessert?  We have a delicious chocolate cheese cake."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I don't think so.  I'm on a diet.  Just bring the check, please."
+      }
+    ]
+  }
+}

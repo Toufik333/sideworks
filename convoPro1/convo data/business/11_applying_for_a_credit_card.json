@@ -1,0 +1,162 @@
+{
+  "id": "business_11",
+  "slug": "11_applying_for_a_credit_card",
+  "title": "Applying for a Credit Card",
+  "category": "Business",
+  "category_slug": "business",
+  "book_page": 17,
+  "pdf_page": 25,
+  "speakers": [
+    "Alex",
+    "Credit Empl.",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 17,
+    "turns": [
+      {
+        "speaker": "Credit Empl.",
+        "text": "Are you applying for a charge account?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes.  How long will it take for approval?"
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "Only a few weeks.  Have you filled out the application form yet?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Not entirely.  I'm not a U.S. citizen."
+      },
+      {
+        "speaker": "Alex",
+        "text": "My bank and previous charge accounts are all abroad.  What should I do?"
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "I don't think there'll be a problem.  Just write down the name and number of your accounts at home."
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "We'll let our credit office work out the details."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Is there a charge to use the card?"
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "There's no charge for the card itself."
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "You pay a small amount of interest on the remaining balance at the end of each month."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Is there a limit on what I can charge?"
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "We'll start you off with a $1,200 maximum."
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "If your credit history is good, and you need to increase your line, we can usually do it."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Great.  When can I start using it?"
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "We should have approval within ten days.  Where shall we mail your card?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "To this address."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'm having all my mail forwarded to my attorney's office while I'm out of town."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 17,
+    "turns": [
+      {
+        "speaker": "Credit Empl.",
+        "text": "Are you applying for a charge account?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes.  How long will it take for approval?"
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "Only a few weeks.  Have you filled out the application form yet?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Not entirely.  I'm not a U.S. citizen."
+      },
+      {
+        "speaker": "Maria",
+        "text": "My bank and previous charge accounts are all abroad.  What should I do?"
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "I don't think there'll be a problem.  Just write down the name and number of your accounts at home."
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "We'll let our credit office work out the details."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Is there a charge to use the card?"
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "There's no charge for the card itself."
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "You pay a small amount of interest on the remaining balance at the end of each month."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Is there a limit on what I can charge?"
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "We'll start you off with a $1,200 maximum."
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "If your credit history is good, and you need to increase your line, we can usually do it."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Great.  When can I start using it?"
+      },
+      {
+        "speaker": "Credit Empl.",
+        "text": "We should have approval within ten days.  Where shall we mail your card?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "To this address."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I'm having all my mail forwarded to my attorney's office while I'm out of town."
+      }
+    ]
+  }
+}

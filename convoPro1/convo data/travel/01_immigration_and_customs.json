@@ -1,0 +1,139 @@
+{
+  "id": "travel_01",
+  "slug": "01_immigration_and_customs",
+  "title": "Immigration and Customs",
+  "category": "Travel",
+  "category_slug": "travel",
+  "book_page": 7,
+  "pdf_page": 15,
+  "speakers": [
+    "Alex",
+    "Cust. Agent",
+    "Imm. Agent",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 15,
+    "turns": [
+      {
+        "speaker": "Imm. Agent",
+        "text": "Good afternoon."
+      },
+      {
+        "speaker": "Imm. Agent",
+        "text": "May I see your passport please?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes, here it is, and here's my visa."
+      },
+      {
+        "speaker": "Imm. Agent",
+        "text": "Thank you.  You have a tourist visa for three months."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes, that's right.  I plan to travel some in the U.S."
+      },
+      {
+        "speaker": "Imm. Agent",
+        "text": "Where are you going?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'm going to spend some time in Atlanta."
+      },
+      {
+        "speaker": "Alex",
+        "text": "After that, I'm going to Washington, Chicago, and California."
+      },
+      {
+        "speaker": "Imm. Agent",
+        "text": "All right.  Enjoy your stay!"
+      },
+      {
+        "speaker": "Cust. Agent",
+        "text": "Hi!  Anything to declare?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Excuse me?  I don't understand."
+      },
+      {
+        "speaker": "Cust. Agent",
+        "text": "Do you have any valuables or alcohol to declare?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "No, nothing at all."
+      },
+      {
+        "speaker": "Cust. Agent",
+        "text": "O.K.  You can go ahead."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Thank you."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 13,
+    "turns": [
+      {
+        "speaker": "Imm. Agent",
+        "text": "Good afternoon.  May I see your passport please?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes, here it is, and here's my visa."
+      },
+      {
+        "speaker": "Imm. Agent",
+        "text": "Thank you.  You have a tourist visa for three months."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes, that's right.  I plan to travel some in the U.S."
+      },
+      {
+        "speaker": "Imm. Agent",
+        "text": "Where are you going?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I'm going to spend some time in Atlanta.  After that, I'm going to Washington, Chicago, and California."
+      },
+      {
+        "speaker": "Imm. Agent",
+        "text": "All right.  Enjoy your stay!"
+      },
+      {
+        "speaker": "Cust. Agent",
+        "text": "Hi!  Anything to declare?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Excuse me?  I don't understand."
+      },
+      {
+        "speaker": "Cust. Agent",
+        "text": "Do you have any valuables or alcohol to declare?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "No, nothing at all."
+      },
+      {
+        "speaker": "Cust. Agent",
+        "text": "O.K.  You can go ahead."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Thank you."
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "business_13",
+  "slug": "13_an_invitation",
+  "title": "An Invitation",
+  "category": "Business",
+  "category_slug": "business",
+  "book_page": 19,
+  "pdf_page": 27,
+  "speakers": [
+    "Alex",
+    "Maria",
+    "Mr. Jones",
+    "Mrs. Jones"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Mrs. Jones",
+        "text": "Good evening.  I'm Ellen Jones.  Won't you come in?"
+      },
+      {
+        "speaker": "Mrs. Jones",
+        "text": "What lovely flowers!  Thank you."
+      },
+      {
+        "speaker": "Mrs. Jones",
+        "text": "I'll call Michael.  Please make yourself at home."
+      },
+      {
+        "speaker": "Mr. Jones",
+        "text": "Hello, I'm so glad to meet you."
+      },
+      {
+        "speaker": "Mr. Jones",
+        "text": "Thomas told me so much about you.  Did you know you were his favorite?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "No.  I'm sorry I didn't get to see him again before he died."
+      },
+      {
+        "speaker": "Mr. Jones",
+        "text": "So, what brings you to Chicago?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Uncle Thomas wanted me to know more about the city."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Did he live around here?"
+      },
+      {
+        "speaker": "Mrs. Jones",
+        "text": "Yes, we became friends almost twenty years ago."
+      },
+      {
+        "speaker": "Mrs. Jones",
+        "text": "He had moved here from Washington."
+      },
+      {
+        "speaker": "Alex",
+        "text": "He left Chicago a few years later and moved to the West Coast."
+      },
+      {
+        "speaker": "Mr. Jones",
+        "text": "Chicago winters were too harsh for him.  He wanted more sun and warmer temperatures."
+      },
+      {
+        "speaker": "Mrs. Jones",
+        "text": "Dinner is ready."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 10,
+    "turns": [
+      {
+        "speaker": "Mrs. Jones",
+        "text": "Good evening.  I'm Ellen Jones.  Won't you come in?"
+      },
+      {
+        "speaker": "Mrs. Jones",
+        "text": "What lovely flowers!  Thank you.  I'll call Michael.  Please make yourself at home."
+      },
+      {
+        "speaker": "Mr. Jones",
+        "text": "Hello, I'm so glad to meet you.  Stephanie told me so much about you.  Did you know you were her favorite?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "No.  I'm sorry I didn't get to see her again before she died."
+      },
+      {
+        "speaker": "Mr. Jones",
+        "text": "So, what brings you to Chicago?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Aunt Stephanie wanted me to know more about the city.  Did she live around here?"
+      },
+      {
+        "speaker": "Mrs. Jones",
+        "text": "Yes, we became friends almost twenty years ago.  She had moved here from Washington."
+      },
+      {
+        "speaker": "Maria",
+        "text": "She left Chicago a few years later and moved to the West Coast."
+      },
+      {
+        "speaker": "Mr. Jones",
+        "text": "Chicago winters were too harsh for her.  She wanted more sun and warmer temperatures."
+      },
+      {
+        "speaker": "Mrs. Jones",
+        "text": "Dinner is ready."
+      }
+    ]
+  }
+}

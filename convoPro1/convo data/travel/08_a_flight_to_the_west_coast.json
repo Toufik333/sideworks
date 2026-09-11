@@ -1,0 +1,123 @@
+{
+  "id": "travel_08",
+  "slug": "08_a_flight_to_the_west_coast",
+  "title": "A Flight to the West Coast",
+  "category": "Travel",
+  "category_slug": "travel",
+  "book_page": 14,
+  "pdf_page": 22,
+  "speakers": [
+    "Alex",
+    "Flight Attndt.",
+    "Maria",
+    "Ticket Agent"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Ticket Agent",
+        "text": "A ticket to San Francisco."
+      },
+      {
+        "speaker": "Ticket Agent",
+        "text": "How many pieces of luggage will you be checking?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Just two."
+      },
+      {
+        "speaker": "Alex",
+        "text": "May I have an aisle seat, please?"
+      },
+      {
+        "speaker": "Ticket Agent",
+        "text": "Yes, seat 12-C in the coach section."
+      },
+      {
+        "speaker": "Ticket Agent",
+        "text": "You'll be boarding in about 30 minutes from Gate 16."
+      },
+      {
+        "speaker": "Flight Attndt.",
+        "text": "Good morning.  Can I offer you something to drink?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Coffee, please.  No cream or sugar."
+      },
+      {
+        "speaker": "Flight Attndt.",
+        "text": "Today we'll be serving lunch."
+      },
+      {
+        "speaker": "Alex",
+        "text": "How long will it take to get to San Francisco?"
+      },
+      {
+        "speaker": "Flight Attndt.",
+        "text": "About four hours."
+      },
+      {
+        "speaker": "Flight Attndt.",
+        "text": "Would you like a newspaper or magazine?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "No thanks, I brought a book."
+      },
+      {
+        "speaker": "Alex",
+        "text": "It's all about U.S. history  --  and it's fascinating!"
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 10,
+    "turns": [
+      {
+        "speaker": "Ticket Agent",
+        "text": "A ticket to San Francisco.  How many pieces of luggage will you be checking?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Just two.  May I have an aisle seat, please?"
+      },
+      {
+        "speaker": "Ticket Agent",
+        "text": "Yes, seat 12-C in the coach section."
+      },
+      {
+        "speaker": "Ticket Agent",
+        "text": "You'll be boarding in about 30 minutes from Gate 16."
+      },
+      {
+        "speaker": "Flight Attndt.",
+        "text": "Good morning.  Can I offer you something to drink?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Coffee, please.  No cream or sugar."
+      },
+      {
+        "speaker": "Flight Attndt.",
+        "text": "Today we'll be serving lunch."
+      },
+      {
+        "speaker": "Maria",
+        "text": "How long will it take to get to San Francisco?"
+      },
+      {
+        "speaker": "Flight Attndt.",
+        "text": "About four hours.  Would you like a newspaper or magazine?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "No thanks, I brought a book.  It's all about U.S. history  --  and it's fascinating!"
+      }
+    ]
+  }
+}

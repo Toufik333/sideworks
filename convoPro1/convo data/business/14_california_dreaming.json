@@ -1,0 +1,89 @@
+{
+  "id": "business_14",
+  "slug": "14_california_dreaming",
+  "title": "California Dreaming",
+  "category": "Business",
+  "category_slug": "business",
+  "book_page": 20,
+  "pdf_page": 28,
+  "speakers": [
+    "Alex",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 8,
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "\"One of my favorite places in America is the area around Monterey, California."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I would like my nephew to visit Monterey the way I did, as a tourist.  He should do the following:"
+      },
+      {
+        "speaker": "Alex",
+        "text": "1.  Have lunch at a restaurant on Cannery Row.  Sit at a table overlooking the water."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Perhaps you'll be able to catch a glimpse of the famous sea otters."
+      },
+      {
+        "speaker": "Alex",
+        "text": "2.  Visit the Monterey Bay Aquarium."
+      },
+      {
+        "speaker": "Alex",
+        "text": "3.  Take the scenic 17 (Seventeen)-Mile Drive."
+      },
+      {
+        "speaker": "Alex",
+        "text": "4.  Drive on Highway 1 down to Big Sur for a splendid view of the rugged California coastline."
+      },
+      {
+        "speaker": "Alex",
+        "text": "5.  On the return drive to Monterey, spend a night at the quaint Lamp Lighter Inn in beautiful Carmel by the Sea.  Ask for the Hansel and Gretel cottage if you can get it.\""
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 8,
+    "turns": [
+      {
+        "speaker": "Maria",
+        "text": "\"One of my favorite places in America is the area around Monterey, California."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I would like my niece to visit Monterey the way I did, as a tourist.  She should do the following:"
+      },
+      {
+        "speaker": "Maria",
+        "text": "1.  Have lunch at a restaurant on Cannery Row.  Sit at a table overlooking the water."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Perhaps you'll be able to catch a glimpse of the famous sea otters."
+      },
+      {
+        "speaker": "Maria",
+        "text": "2.  Visit the Monterey Bay Aquarium."
+      },
+      {
+        "speaker": "Maria",
+        "text": "3.  Take the scenic 17 (Seventeen)-Mile Drive."
+      },
+      {
+        "speaker": "Maria",
+        "text": "4.  Drive on Highway 1 down to Big Sur for a splendid view of the rugged California coastline."
+      },
+      {
+        "speaker": "Maria",
+        "text": "5.  On the return drive to Monterey, spend a night at the quaint Lamp Lighter Inn... in beautiful Carmel by the Sea.  Ask for the Hansel and Gretel cottage if you can get it.\""
+      }
+    ]
+  }
+}

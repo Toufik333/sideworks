@@ -1,0 +1,154 @@
+{
+  "id": "everyday_life_21",
+  "slug": "21_moving_day",
+  "title": "Moving Day",
+  "category": "Everyday Life",
+  "category_slug": "everyday_life",
+  "book_page": 27,
+  "pdf_page": 35,
+  "speakers": [
+    "2nd Manager",
+    "Alex",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 18,
+    "turns": [
+      {
+        "speaker": "2nd Manager",
+        "text": "Good morning.  Are you ready to see the apartment?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes.  Let's go inside."
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "We'll start with the kitchen and dining room."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Oh good, a refrigerator and stove."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Is there a dishwasher, too?"
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "It's right over here, next to the sink."
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "There's also a garbage disposal and a trash compactor."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'd like to take a look at the bedrooms and bath."
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "Here are the bedrooms.  They're connected by the bathroom."
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "There's also a half bath off the living room."
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "Which bedroom will you use?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I like the one facing the pool."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'll use the other one for my study."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Can I get a desk and chair for the study?"
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "I'll call the office and see if there are any in storage."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I don't have a car.  Is there a grocery store nearby?"
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "You're in luck.  There's a supermarket down the street.  It's about a ten-minute walk."
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "Let's go back to my office and talk about your lease."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "2nd Manager",
+        "text": "Good morning.  Are you ready to see the apartment?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes.  Let's go inside."
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "We'll start with the kitchen and dining room."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Oh good, a refrigerator and stove.  Is there a dishwasher, too?"
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "It's right over here, next to the sink.  There's also a garbage disposal and a trash compactor."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I'd like to take a look at the bedrooms and bath."
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "Here are the bedrooms.  They're connected by the bathroom.  There's also a half bath off the living room."
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "Which bedroom will you use?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I like the one facing the pool.  I'll use the other one for my study."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Can I get a desk and chair for the study?"
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "I'll call the office and see if there are any in storage."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I don't have a car.  Is there a grocery store nearby?"
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "You're in luck.  There's a supermarket down the street.  It's about a ten-minute walk."
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "Let's go back to my office and talk about your lease."
+      }
+    ]
+  }
+}

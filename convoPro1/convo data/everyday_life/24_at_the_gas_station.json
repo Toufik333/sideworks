@@ -1,0 +1,114 @@
+{
+  "id": "everyday_life_24",
+  "slug": "24_at_the_gas_station",
+  "title": "At the Gas Station",
+  "category": "Everyday Life",
+  "category_slug": "everyday_life",
+  "book_page": 30,
+  "pdf_page": 38,
+  "speakers": [
+    "Alex",
+    "Attendant",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 13,
+    "turns": [
+      {
+        "speaker": "Attendant",
+        "text": "Regular or super unleaded?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Fill it up with regular, please."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Could you also check the oil and the tires?"
+      },
+      {
+        "speaker": "Attendant",
+        "text": "Your oil is a little low.  Shall I put in a quart?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "O.K.  Would you mind cleaning the windshield, too?"
+      },
+      {
+        "speaker": "Attendant",
+        "text": "Sure.  Where are you headed?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "To Washington.  I've got to do some research there."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I know nothing about the city."
+      },
+      {
+        "speaker": "Attendant",
+        "text": "It's a great place  --  lots of good restaurants, museums, and stores."
+      },
+      {
+        "speaker": "Attendant",
+        "text": "How long will you be there?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'm not sure yet.  Probably several days."
+      },
+      {
+        "speaker": "Attendant",
+        "text": "Have a safe trip!"
+      },
+      {
+        "speaker": "Attendant",
+        "text": "And don't miss the Smithsonian!"
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 9,
+    "turns": [
+      {
+        "speaker": "Attendant",
+        "text": "Regular or super unleaded?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Fill it up with regular, please.  Could you also check the oil and the tires?"
+      },
+      {
+        "speaker": "Attendant",
+        "text": "Your oil is a little low.  Shall I put in a quart?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "O.K.  Would you mind cleaning the windshield, too?"
+      },
+      {
+        "speaker": "Attendant",
+        "text": "Sure.  Where are you headed?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "To Washington.  I've got to do some research there.  I know nothing about the city."
+      },
+      {
+        "speaker": "Attendant",
+        "text": "It's a great place  --  lots of good restaurants, museums, and stores.  How long will you be there?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I'm not sure yet.  Probably several days."
+      },
+      {
+        "speaker": "Attendant",
+        "text": "Have a safe trip!  And don't miss the Smithsonian!"
+      }
+    ]
+  }
+}

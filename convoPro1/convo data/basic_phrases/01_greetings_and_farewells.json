@@ -1,0 +1,44 @@
+{
+  "id": "basics_01",
+  "slug": "01_greetings_and_farewells",
+  "title": "Greetings and Farewells",
+  "category": "Basic Phrases",
+  "category_slug": "basic_phrases",
+  "book_page": 1,
+  "pdf_page": 9,
+  "sections": [
+    {
+      "subheading": "WHAT TO SAY FIRST",
+      "phrases": [
+        "Hi.",
+        "Hello.",
+        "Good morning.",
+        "Good evening."
+      ]
+    },
+    {
+      "subheading": "I'M OK, YOU'RE OK",
+      "phrases": [
+        "How are you?",
+        "How's it going?",
+        "What's up?",
+        "Fine, thanks.",
+        "OK.",
+        "Pretty good.",
+        "I'm all right.",
+        "Nothing much.",
+        "And you?"
+      ]
+    },
+    {
+      "subheading": "WHAT TO SAY LAST",
+      "phrases": [
+        "Bye.",
+        "Good bye.",
+        "See you later.",
+        "Sorry, I have to go now.",
+        "Good night."
+      ]
+    }
+  ]
+}

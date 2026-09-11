@@ -1,0 +1,166 @@
+{
+  "id": "travel_04",
+  "slug": "04_checking_into_a_hotel",
+  "title": "Checking into a Hotel",
+  "category": "Travel",
+  "category_slug": "travel",
+  "book_page": 10,
+  "pdf_page": 18,
+  "speakers": [
+    "Alex",
+    "Desk Clerk",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 20,
+    "turns": [
+      {
+        "speaker": "Desk Clerk",
+        "text": "Welcome to the Peachtree Plaza.  Do you have a reservation?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes, I do.  I'll be staying for two or three days."
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "What is your name?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Alex Smith."
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "Are you here for business or pleasure?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Could you please speak more slowly?"
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "Is this a business trip or just a vacation?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Both, actually."
+      },
+      {
+        "speaker": "Alex",
+        "text": "My uncle died recently in Atlanta.  I've come to take care of his estate."
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "I'm sorry for your loss."
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "We'll make your stay here as worry-free as possible."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Thank you."
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "We have room 758 reserved for you.  Will you be paying with cash or a credit card?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "A credit card.  Here it is."
+      },
+      {
+        "speaker": "Alex",
+        "text": "What's the rate?"
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "$129.00 per night.  There's also a complimentary continental breakfast."
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "I need to make an imprint of your credit card."
+      },
+      {
+        "speaker": "Alex",
+        "text": "How do I get to my room?"
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "Take the elevator on the right to the seventh floor, and turn to your left after you exit the elevator."
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "The room will be on your right.  A bellman will bring up your bags."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 15,
+    "turns": [
+      {
+        "speaker": "Desk Clerk",
+        "text": "Welcome to the Peachtree Plaza.  Do you have a reservation?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes, I do.  I'll be staying for two or three days."
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "Are you here for business or pleasure?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Could you please speak more slowly?"
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "Is this a business trip or just a vacation?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Both, actually.  My aunt died recently in Atlanta.  I've come to take care of her estate."
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "I'm sorry for your loss.  We'll make your stay here as worry-free as possible."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Thank you."
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "We have room 758 reserved for you.  Will you be paying with cash or a credit card?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "A credit card.  Here it is.  What's the rate?"
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "$129.00 per night.  There's also a complimentary continental breakfast."
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "I need to make an imprint of your credit card."
+      },
+      {
+        "speaker": "Maria",
+        "text": "How do I get to my room?"
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "Take the elevator on the right to the seventh floor, and turn to your left after you exit the elevator."
+      },
+      {
+        "speaker": "Desk Clerk",
+        "text": "The room will be on your right.  A bellman will bring up your bags."
+      }
+    ]
+  }
+}

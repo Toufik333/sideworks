@@ -1,0 +1,47 @@
+{
+  "id": "basics_03",
+  "slug": "03_introductions",
+  "title": "Introductions",
+  "category": "Basic Phrases",
+  "category_slug": "basic_phrases",
+  "book_page": 3,
+  "pdf_page": 11,
+  "sections": [
+    {
+      "subheading": "INTRODUCTIONS",
+      "phrases": [
+        "This is Ms. Robinson.",
+        "I'd like you to meet some of my friends.",
+        "Nice to meet you.",
+        "My pleasure.",
+        "Do you know Mary?",
+        "How do you do.",
+        "I'm Michael.",
+        "What's your name?",
+        "My name is Mary.",
+        "Call me Jessica.",
+        "It was nice meeting you."
+      ]
+    },
+    {
+      "subheading": "BEING ABROAD",
+      "phrases": [
+        "Where are you from?",
+        "I'm from the United States.",
+        "I come from France.",
+        "I live in Mexico.",
+        "Are you \"American\"?",
+        "Yes, I am.",
+        "No, I'm Canadian.",
+        "How long are you staying?",
+        "Two weeks.",
+        "Just a few days.",
+        "One month.",
+        "How do you like it here?",
+        "I love it.",
+        "It's great.",
+        "It's...different."
+      ]
+    }
+  ]
+}

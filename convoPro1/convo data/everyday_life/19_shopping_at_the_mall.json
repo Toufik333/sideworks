@@ -1,0 +1,146 @@
+{
+  "id": "everyday_life_19",
+  "slug": "19_shopping_at_the_mall",
+  "title": "Shopping at the Mall",
+  "category": "Everyday Life",
+  "category_slug": "everyday_life",
+  "book_page": 25,
+  "pdf_page": 33,
+  "speakers": [
+    "Alex",
+    "Maria",
+    "Salesperson"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 16,
+    "turns": [
+      {
+        "speaker": "Salesperson",
+        "text": "Are you being helped?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "No, I'm not."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'm looking for gifts for my children, possibly T-shirts."
+      },
+      {
+        "speaker": "Salesperson",
+        "text": "For a girl or a boy?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Both.  I have a son and a daughter."
+      },
+      {
+        "speaker": "Salesperson",
+        "text": "What sizes do you need?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I guess I'll need a large for my son and a medium for my daughter."
+      },
+      {
+        "speaker": "Salesperson",
+        "text": "How about the color?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I think I'll get a light green shirt for my daughter and a navy blue one for my son."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Are they easy to take care of?"
+      },
+      {
+        "speaker": "Salesperson",
+        "text": "Yes, they're machine-washable and shouldn't fade or shrink very much."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Fine, I'll take the two shirts."
+      },
+      {
+        "speaker": "Salesperson",
+        "text": "How about something for your wife?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Not right now.  I'm going to look some more."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Where's the fine jewelry department?"
+      },
+      {
+        "speaker": "Salesperson",
+        "text": "Right over there, to the left."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Salesperson",
+        "text": "Are you being helped?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "No, I'm not.  I'm looking for gifts for my children, possibly T-shirts."
+      },
+      {
+        "speaker": "Salesperson",
+        "text": "For a girl or a boy?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Both.  I have a son and a daughter."
+      },
+      {
+        "speaker": "Salesperson",
+        "text": "What sizes do you need?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I guess I'll need a large for my son and a medium for my daughter."
+      },
+      {
+        "speaker": "Salesperson",
+        "text": "How about the color?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I think I'll get a light green shirt for my daughter and a navy blue one for my son."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Are they easy to take care of?"
+      },
+      {
+        "speaker": "Salesperson",
+        "text": "Yes, they're machine-washable and shouldn't fade or shrink very much."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Fine, I'll take the two shirts."
+      },
+      {
+        "speaker": "Salesperson",
+        "text": "How about something for your husband?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Not right now.  I'm going to look some more.  Where's the fine jewelry department?"
+      },
+      {
+        "speaker": "Salesperson",
+        "text": "Right over there, to the left."
+      }
+    ]
+  }
+}

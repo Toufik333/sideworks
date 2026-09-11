@@ -1,0 +1,158 @@
+{
+  "id": "travel_07",
+  "slug": "07_asking_for_directions",
+  "title": "Asking for Directions",
+  "category": "Travel",
+  "category_slug": "travel",
+  "book_page": 13,
+  "pdf_page": 21,
+  "speakers": [
+    "AAA Agent",
+    "Alex",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 16,
+    "turns": [
+      {
+        "speaker": "AAA Agent",
+        "text": "Good morning.  Can I help you?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'm trying to figure out the best way to get to Washington, D.C."
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "Are you driving or flying?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'm driving.  My car's parked outside."
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "You have two options.  The first is to take Interstate 85 north through Georgia, South Carolina, North Carolina, and Virginia."
+      },
+      {
+        "speaker": "Alex",
+        "text": "What's the other option?"
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "You could also take I-75 north through Georgia into Tennessee.  In Tennessee, you pick up I-81 which will take you into Virginia."
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "You then take I-66 to Washington."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Is there a difference in distance between the two?"
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "I-85 is somewhat shorter, but it's not as scenic, and there's usually a lot more traffic."
+      },
+      {
+        "speaker": "Alex",
+        "text": "How do I pick up I-85 in Atlanta?"
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "Just head north on the freeway until you reach the I-285 beltway.  Then follow the signs."
+      },
+      {
+        "speaker": "Alex",
+        "text": "By the way, do you have any information about the Washington, D.C. area?"
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "Sure.  Here's a packet of brochures."
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "Do you need a hotel reservation?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "No thanks.  I've already made one."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 17,
+    "turns": [
+      {
+        "speaker": "AAA Agent",
+        "text": "Good morning.  Can I help you?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I'm trying to figure out the best way to get to Washington, D.C."
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "Are you driving or flying?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I'm driving.  My car's parked outside."
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "You have two options.  The first is to take Interstate 85 north... AAA Agent through Georgia, South Carolina, North Carolina, and Virginia."
+      },
+      {
+        "speaker": "Maria",
+        "text": "What's the other option?"
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "You could also take I-75 north through Georgia into Tennessee."
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "In Tennessee, you pick up I-81 which will take you into Virginia."
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "You then take I-66 to Washington."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Is there a difference in distance between the two?"
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "I-85 is somewhat shorter, but it's not as scenic, and there's usually a lot more traffic."
+      },
+      {
+        "speaker": "Maria",
+        "text": "How do I pick up I-85 in Atlanta?"
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "Just head north on the freeway until you reach the I-285 beltway."
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "Then follow the signs."
+      },
+      {
+        "speaker": "Maria",
+        "text": "By the way, do you have any information about the Washington, D.C. area?"
+      },
+      {
+        "speaker": "AAA Agent",
+        "text": "Sure.  Here's a packet of brochures.  Do you need a hotel reservation?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "No thanks.  I've already made one."
+      }
+    ]
+  }
+}

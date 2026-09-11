@@ -1,0 +1,592 @@
+{
+  "metadata": {
+    "source": "Workbook.pdf",
+    "title": "Learn To Speak English - Conversation Dataset",
+    "total_modules": 35,
+    "categories": [
+      "basic_phrases",
+      "travel",
+      "business",
+      "everyday_life"
+    ],
+    "total_dialogues": 30,
+    "total_basic_modules": 5
+  },
+  "items": [
+    {
+      "id": "basics_01",
+      "type": "basic_phrases",
+      "title": "Greetings and Farewells",
+      "category": "Basic Phrases",
+      "category_slug": "basic_phrases",
+      "book_page": 1,
+      "phrase_count": 18,
+      "json_path": "basic_phrases/01_greetings_and_farewells.json",
+      "md_path": "basic_phrases/01_greetings_and_farewells.md"
+    },
+    {
+      "id": "basics_02",
+      "type": "basic_phrases",
+      "title": "Getting Information",
+      "category": "Basic Phrases",
+      "category_slug": "basic_phrases",
+      "book_page": 2,
+      "phrase_count": 27,
+      "json_path": "basic_phrases/02_getting_information.json",
+      "md_path": "basic_phrases/02_getting_information.md"
+    },
+    {
+      "id": "basics_03",
+      "type": "basic_phrases",
+      "title": "Introductions",
+      "category": "Basic Phrases",
+      "category_slug": "basic_phrases",
+      "book_page": 3,
+      "phrase_count": 26,
+      "json_path": "basic_phrases/03_introductions.json",
+      "md_path": "basic_phrases/03_introductions.md"
+    },
+    {
+      "id": "basics_04",
+      "type": "basic_phrases",
+      "title": "Getting Acquainted",
+      "category": "Basic Phrases",
+      "category_slug": "basic_phrases",
+      "book_page": 4,
+      "phrase_count": 30,
+      "json_path": "basic_phrases/04_getting_acquainted.json",
+      "md_path": "basic_phrases/04_getting_acquainted.md"
+    },
+    {
+      "id": "basics_05",
+      "type": "basic_phrases",
+      "title": "Making Friends",
+      "category": "Basic Phrases",
+      "category_slug": "basic_phrases",
+      "book_page": 5,
+      "phrase_count": 28,
+      "json_path": "basic_phrases/05_making_friends.json",
+      "md_path": "basic_phrases/05_making_friends.md"
+    },
+    {
+      "id": "travel_01",
+      "type": "dialogue",
+      "title": "Immigration and Customs",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 7,
+      "story_turns": 15,
+      "action_turns": 13,
+      "speakers": [
+        "Alex",
+        "Cust. Agent",
+        "Imm. Agent",
+        "Maria"
+      ],
+      "json_path": "travel/01_immigration_and_customs.json",
+      "md_path": "travel/01_immigration_and_customs.md"
+    },
+    {
+      "id": "travel_02",
+      "type": "dialogue",
+      "title": "Changing Money",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 8,
+      "story_turns": 11,
+      "action_turns": 10,
+      "speakers": [
+        "Alex",
+        "Bank Teller",
+        "Maria"
+      ],
+      "json_path": "travel/02_changing_money.json",
+      "md_path": "travel/02_changing_money.md"
+    },
+    {
+      "id": "travel_03",
+      "type": "dialogue",
+      "title": "Public Transportation",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 9,
+      "story_turns": 14,
+      "action_turns": 12,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Trans. Agent"
+      ],
+      "json_path": "travel/03_public_transportation.json",
+      "md_path": "travel/03_public_transportation.md"
+    },
+    {
+      "id": "travel_04",
+      "type": "dialogue",
+      "title": "Checking into a Hotel",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 10,
+      "story_turns": 20,
+      "action_turns": 15,
+      "speakers": [
+        "Alex",
+        "Desk Clerk",
+        "Maria"
+      ],
+      "json_path": "travel/04_checking_into_a_hotel.json",
+      "md_path": "travel/04_checking_into_a_hotel.md"
+    },
+    {
+      "id": "travel_05",
+      "type": "dialogue",
+      "title": "Making a Phone Call",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 11,
+      "story_turns": 10,
+      "action_turns": 9,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Operator"
+      ],
+      "json_path": "travel/05_making_a_phone_call.json",
+      "md_path": "travel/05_making_a_phone_call.md"
+    },
+    {
+      "id": "travel_06",
+      "type": "dialogue",
+      "title": "Renting a Car",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 12,
+      "story_turns": 14,
+      "action_turns": 14,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Rental Agent"
+      ],
+      "json_path": "travel/06_renting_a_car.json",
+      "md_path": "travel/06_renting_a_car.md"
+    },
+    {
+      "id": "travel_07",
+      "type": "dialogue",
+      "title": "Asking for Directions",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 13,
+      "story_turns": 16,
+      "action_turns": 17,
+      "speakers": [
+        "AAA Agent",
+        "Alex",
+        "Maria"
+      ],
+      "json_path": "travel/07_asking_for_directions.json",
+      "md_path": "travel/07_asking_for_directions.md"
+    },
+    {
+      "id": "travel_08",
+      "type": "dialogue",
+      "title": "A Flight to the West Coast",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 14,
+      "story_turns": 14,
+      "action_turns": 10,
+      "speakers": [
+        "Alex",
+        "Flight Attndt.",
+        "Maria",
+        "Ticket Agent"
+      ],
+      "json_path": "travel/08_a_flight_to_the_west_coast.json",
+      "md_path": "travel/08_a_flight_to_the_west_coast.md"
+    },
+    {
+      "id": "business_09",
+      "type": "dialogue",
+      "title": "Making an Appointment",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 15,
+      "story_turns": 14,
+      "action_turns": 13,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Mr. Young",
+        "Secretary"
+      ],
+      "json_path": "business/09_making_an_appointment.json",
+      "md_path": "business/09_making_an_appointment.md"
+    },
+    {
+      "id": "business_10",
+      "type": "dialogue",
+      "title": "Meeting an Attorney",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 16,
+      "story_turns": 15,
+      "action_turns": 14,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Mr. Young"
+      ],
+      "json_path": "business/10_meeting_an_attorney.json",
+      "md_path": "business/10_meeting_an_attorney.md"
+    },
+    {
+      "id": "business_11",
+      "type": "dialogue",
+      "title": "Applying for a Credit Card",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 17,
+      "story_turns": 17,
+      "action_turns": 17,
+      "speakers": [
+        "Alex",
+        "Credit Empl.",
+        "Maria"
+      ],
+      "json_path": "business/11_applying_for_a_credit_card.json",
+      "md_path": "business/11_applying_for_a_credit_card.md"
+    },
+    {
+      "id": "business_12",
+      "type": "dialogue",
+      "title": "A Washington Traffic Jam",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 18,
+      "story_turns": 11,
+      "action_turns": 11,
+      "speakers": [
+        "Alex",
+        "Maria"
+      ],
+      "json_path": "business/12_a_washington_traffic_jam.json",
+      "md_path": "business/12_a_washington_traffic_jam.md"
+    },
+    {
+      "id": "business_13",
+      "type": "dialogue",
+      "title": "An Invitation",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 19,
+      "story_turns": 14,
+      "action_turns": 10,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Mr. Jones",
+        "Mrs. Jones"
+      ],
+      "json_path": "business/13_an_invitation.json",
+      "md_path": "business/13_an_invitation.md"
+    },
+    {
+      "id": "business_14",
+      "type": "dialogue",
+      "title": "California Dreaming",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 20,
+      "story_turns": 8,
+      "action_turns": 8,
+      "speakers": [
+        "Alex",
+        "Maria"
+      ],
+      "json_path": "business/14_california_dreaming.json",
+      "md_path": "business/14_california_dreaming.md"
+    },
+    {
+      "id": "business_15",
+      "type": "dialogue",
+      "title": "A Business Lunch",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 21,
+      "story_turns": 18,
+      "action_turns": 16,
+      "speakers": [
+        "Alex",
+        "Colleague",
+        "Maria"
+      ],
+      "json_path": "business/15_a_business_lunch.json",
+      "md_path": "business/15_a_business_lunch.md"
+    },
+    {
+      "id": "business_16",
+      "type": "dialogue",
+      "title": "Collecting Your Inheritance",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 22,
+      "story_turns": 17,
+      "action_turns": 13,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Mr. Young"
+      ],
+      "json_path": "business/16_collecting_your_inheritance.json",
+      "md_path": "business/16_collecting_your_inheritance.md"
+    },
+    {
+      "id": "everyday_life_17",
+      "type": "dialogue",
+      "title": "Dining Out",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 23,
+      "story_turns": 17,
+      "action_turns": 14,
+      "speakers": [
+        "Alex",
+        "Hostess",
+        "Maria",
+        "Waiter"
+      ],
+      "json_path": "everyday_life/17_dining_out.json",
+      "md_path": "everyday_life/17_dining_out.md"
+    },
+    {
+      "id": "everyday_life_18",
+      "type": "dialogue",
+      "title": "At the Movies",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 24,
+      "story_turns": 12,
+      "action_turns": 12,
+      "speakers": [
+        "Alex",
+        "Cashier",
+        "Clerk",
+        "Maria"
+      ],
+      "json_path": "everyday_life/18_at_the_movies.json",
+      "md_path": "everyday_life/18_at_the_movies.md"
+    },
+    {
+      "id": "everyday_life_19",
+      "type": "dialogue",
+      "title": "Shopping at the Mall",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 25,
+      "story_turns": 16,
+      "action_turns": 14,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Salesperson"
+      ],
+      "json_path": "everyday_life/19_shopping_at_the_mall.json",
+      "md_path": "everyday_life/19_shopping_at_the_mall.md"
+    },
+    {
+      "id": "everyday_life_20",
+      "type": "dialogue",
+      "title": "Finding an Apartment",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 26,
+      "story_turns": 14,
+      "action_turns": 14,
+      "speakers": [
+        "1st Manager",
+        "2nd Manager",
+        "Alex",
+        "Maria"
+      ],
+      "json_path": "everyday_life/20_finding_an_apartment.json",
+      "md_path": "everyday_life/20_finding_an_apartment.md"
+    },
+    {
+      "id": "everyday_life_21",
+      "type": "dialogue",
+      "title": "Moving Day",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 27,
+      "story_turns": 18,
+      "action_turns": 14,
+      "speakers": [
+        "2nd Manager",
+        "Alex",
+        "Maria"
+      ],
+      "json_path": "everyday_life/21_moving_day.json",
+      "md_path": "everyday_life/21_moving_day.md"
+    },
+    {
+      "id": "everyday_life_22",
+      "type": "dialogue",
+      "title": "Shopping for Groceries",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 28,
+      "story_turns": 15,
+      "action_turns": 14,
+      "speakers": [
+        "Alex",
+        "Baker",
+        "Butcher",
+        "Maria",
+        "Prod. Clerk"
+      ],
+      "json_path": "everyday_life/22_shopping_for_groceries.json",
+      "md_path": "everyday_life/22_shopping_for_groceries.md"
+    },
+    {
+      "id": "everyday_life_23",
+      "type": "dialogue",
+      "title": "At the Laundry",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 29,
+      "story_turns": 14,
+      "action_turns": 13,
+      "speakers": [
+        "1st Neighbor",
+        "2nd Neighbor",
+        "Alex",
+        "Maria"
+      ],
+      "json_path": "everyday_life/23_at_the_laundry.json",
+      "md_path": "everyday_life/23_at_the_laundry.md"
+    },
+    {
+      "id": "everyday_life_24",
+      "type": "dialogue",
+      "title": "At the Gas Station",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 30,
+      "story_turns": 13,
+      "action_turns": 9,
+      "speakers": [
+        "Alex",
+        "Attendant",
+        "Maria"
+      ],
+      "json_path": "everyday_life/24_at_the_gas_station.json",
+      "md_path": "everyday_life/24_at_the_gas_station.md"
+    },
+    {
+      "id": "everyday_life_25",
+      "type": "dialogue",
+      "title": "Car Trouble",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 31,
+      "story_turns": 14,
+      "action_turns": 12,
+      "speakers": [
+        "Alex",
+        "HP Officer",
+        "Maria"
+      ],
+      "json_path": "everyday_life/25_car_trouble.json",
+      "md_path": "everyday_life/25_car_trouble.md"
+    },
+    {
+      "id": "everyday_life_26",
+      "type": "dialogue",
+      "title": "A Fender Bender in Chicago",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 32,
+      "story_turns": 15,
+      "action_turns": 12,
+      "speakers": [
+        "1st Motorist",
+        "2nd Motorist",
+        "Alex",
+        "Maria",
+        "Officer"
+      ],
+      "json_path": "everyday_life/26_a_fender_bender_in_chicago.json",
+      "md_path": "everyday_life/26_a_fender_bender_in_chicago.md"
+    },
+    {
+      "id": "everyday_life_27",
+      "type": "dialogue",
+      "title": "A Household Emergency",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 33,
+      "story_turns": 14,
+      "action_turns": 10,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Plumber"
+      ],
+      "json_path": "everyday_life/27_a_household_emergency.json",
+      "md_path": "everyday_life/27_a_household_emergency.md"
+    },
+    {
+      "id": "everyday_life_28",
+      "type": "dialogue",
+      "title": "Under the Weather",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 34,
+      "story_turns": 13,
+      "action_turns": 10,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Nurse"
+      ],
+      "json_path": "everyday_life/28_under_the_weather.json",
+      "md_path": "everyday_life/28_under_the_weather.md"
+    },
+    {
+      "id": "everyday_life_29",
+      "type": "dialogue",
+      "title": "At the Doctor's Office",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 35,
+      "story_turns": 14,
+      "action_turns": 11,
+      "speakers": [
+        "Alex",
+        "Doctor",
+        "Maria"
+      ],
+      "json_path": "everyday_life/29_at_the_doctors_office.json",
+      "md_path": "everyday_life/29_at_the_doctors_office.md"
+    },
+    {
+      "id": "everyday_life_30",
+      "type": "dialogue",
+      "title": "At the Dentist's Office",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 36,
+      "story_turns": 16,
+      "action_turns": 12,
+      "speakers": [
+        "Alex",
+        "Dentist",
+        "Maria"
+      ],
+      "json_path": "everyday_life/30_at_the_dentists_office.json",
+      "md_path": "everyday_life/30_at_the_dentists_office.md"
+    }
+  ]
+}

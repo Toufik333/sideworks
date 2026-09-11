@@ -1,0 +1,146 @@
+{
+  "id": "business_16",
+  "slug": "16_collecting_your_inheritance",
+  "title": "Collecting Your Inheritance",
+  "category": "Business",
+  "category_slug": "business",
+  "book_page": 22,
+  "pdf_page": 30,
+  "speakers": [
+    "Alex",
+    "Maria",
+    "Mr. Young"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 17,
+    "turns": [
+      {
+        "speaker": "Mr. Young",
+        "text": "Well, how did your trip go?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "It was great.  I had no idea the U.S. was so large."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I thought I would never get back to Atlanta."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Did you follow your uncle's instructions?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I think so.  Here are my receipts and the other items he wanted me to collect."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I think everything is in order."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Yes, I believe you have satisfied the conditions in your uncle's will."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Here's your check."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "You can deposit it once you get home, if you want."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Wow!  I think I'll do that."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'll have a lot of credit card bills waiting for me."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "One thing is for sure, your English has really improved since you arrived."
+      },
+      {
+        "speaker": "Alex",
+        "text": "You're kind.  I think it has, too."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I wonder how I'll keep it up."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "With the money from your inheritance, you'll be able to come back to the U.S. as often as you like, or go anywhere else in the world for that matter."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Have a safe trip home!"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Thank you.  I will be back!"
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 13,
+    "turns": [
+      {
+        "speaker": "Mr. Young",
+        "text": "Well, how did your trip go?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "It was great.  I had no idea the U.S. was so large."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I thought I would never get back to Atlanta."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Did you follow your aunt's instructions?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I think so.  Here are my receipts and the other items she wanted me to collect."
+      },
+      {
+        "speaker": "Maria",
+        "text": "I think everything is in order."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "Yes, I believe you have satisfied the conditions in your aunt's will.  Here's your check."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "You can deposit it once you get home, if you want."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Wow!  I think I'll do that.  I'll have a lot of credit card bills waiting for me."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "One thing is for sure, your English has really improved since you arrived."
+      },
+      {
+        "speaker": "Maria",
+        "text": "You're kind.  I think it has, too.  I wonder how I'll keep it up."
+      },
+      {
+        "speaker": "Mr. Young",
+        "text": "With the money from your inheritance, you'll be able to come back to the U.S. as often as you like, or go anywhere else in the world for that matter.  Have a safe trip home!"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Thank you.  I will be back!"
+      }
+    ]
+  }
+}

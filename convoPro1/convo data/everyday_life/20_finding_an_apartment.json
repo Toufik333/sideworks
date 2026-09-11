@@ -1,0 +1,139 @@
+{
+  "id": "everyday_life_20",
+  "slug": "20_finding_an_apartment",
+  "title": "Finding an Apartment",
+  "category": "Everyday Life",
+  "category_slug": "everyday_life",
+  "book_page": 26,
+  "pdf_page": 34,
+  "speakers": [
+    "1st Manager",
+    "2nd Manager",
+    "Alex",
+    "Maria"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "Hello, I'm calling about an apartment.  I'd like to rent a furnished, two-bedroom place."
+      },
+      {
+        "speaker": "1st Manager",
+        "text": "We have one furnished apartment left."
+      },
+      {
+        "speaker": "1st Manager",
+        "text": "It's air conditioned and rents for $565 per month."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Are the utilities included?"
+      },
+      {
+        "speaker": "1st Manager",
+        "text": "The water is, but not the gas and electricity."
+      },
+      {
+        "speaker": "Alex",
+        "text": "That's a little more than I wanted to pay.  Thanks anyway."
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "Hello, Breezeway Manor Apartments, how may I help you?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Do you have a furnished, two-bedroom apartment in the $400 range?"
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "Why yes, you're in luck.  One just came open today."
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "It goes for $450 per month, including water."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Is it on the first or second floor?"
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "The first floor.  It's very close to our swimming pool.  Shall I hold it for you?"
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "I'll need one month's rent as a deposit as soon as possible."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes, please do.  I'll be right over."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Maria",
+        "text": "Hello, I'm calling about an apartment.  I'd like to rent a furnished, two-bedroom place."
+      },
+      {
+        "speaker": "1st Manager",
+        "text": "We have one furnished apartment left."
+      },
+      {
+        "speaker": "1st Manager",
+        "text": "It's air conditioned and rents for $575 per month."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Are the utilities included?"
+      },
+      {
+        "speaker": "1st Manager",
+        "text": "The water is, but not the gas and electricity."
+      },
+      {
+        "speaker": "Maria",
+        "text": "That's a little more than I wanted to pay.  Thanks anyway."
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "Hello, Breezeway Manor Apartments, how may I help you?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Do you have a furnished, two-bedroom apartment in the $400 range?"
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "Why yes, you're in luck.  One just came open today."
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "It goes for $450 per month, including water."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Is it on the first or second floor?"
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "The first floor.  It's very close to our swimming pool.  Shall I hold it for you?"
+      },
+      {
+        "speaker": "2nd Manager",
+        "text": "I'll need one month's rent as a deposit as soon as possible."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes, please do.  I'll be right over."
+      }
+    ]
+  }
+}

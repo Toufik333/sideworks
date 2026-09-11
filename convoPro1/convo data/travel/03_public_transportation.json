@@ -1,0 +1,130 @@
+{
+  "id": "travel_03",
+  "slug": "03_public_transportation",
+  "title": "Public Transportation",
+  "category": "Travel",
+  "category_slug": "travel",
+  "book_page": 9,
+  "pdf_page": 17,
+  "speakers": [
+    "Alex",
+    "Maria",
+    "Trans. Agent"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Trans. Agent",
+        "text": "May I help you?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yes, thanks."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'm staying at the Peachtree Plaza in town. What's the best way to get there?"
+      },
+      {
+        "speaker": "Trans. Agent",
+        "text": "You can take a cab, bus, limo, or hotel shuttle."
+      },
+      {
+        "speaker": "Alex",
+        "text": "What do you recommend?"
+      },
+      {
+        "speaker": "Trans. Agent",
+        "text": "That depends.  A cab is faster but more expensive."
+      },
+      {
+        "speaker": "Trans. Agent",
+        "text": "The bus is cheaper but a little slow."
+      },
+      {
+        "speaker": "Trans. Agent",
+        "text": "It would probably be a good idea to take your hotel shuttle."
+      },
+      {
+        "speaker": "Alex",
+        "text": "All right.  Where do I catch it?"
+      },
+      {
+        "speaker": "Trans. Agent",
+        "text": "Just go through those doors and look for the shuttle sign."
+      },
+      {
+        "speaker": "Trans. Agent",
+        "text": "When it comes by, wave and the driver will pick you up."
+      },
+      {
+        "speaker": "Alex",
+        "text": "How much does it cost?"
+      },
+      {
+        "speaker": "Trans. Agent",
+        "text": "It's a courtesy shuttle, so it's free. You can tip the driver, if you want."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Thank you for your help."
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 12,
+    "turns": [
+      {
+        "speaker": "Trans. Agent",
+        "text": "May I help you?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Yes, thanks.  I'm staying at the Peachtree Plaza in town.  What's the best way to get there?"
+      },
+      {
+        "speaker": "Trans. Agent",
+        "text": "You can take a cab, bus, limo, or hotel shuttle."
+      },
+      {
+        "speaker": "Maria",
+        "text": "What do you recommend?"
+      },
+      {
+        "speaker": "Trans. Agent",
+        "text": "That depends.  A cab is faster but more expensive.  The bus is cheaper but a little slow."
+      },
+      {
+        "speaker": "Trans. Agent",
+        "text": "It would probably be a good idea to take your hotel shuttle."
+      },
+      {
+        "speaker": "Maria",
+        "text": "All right.  Where do I catch it?"
+      },
+      {
+        "speaker": "Trans. Agent",
+        "text": "Just go through those doors and look for the shuttle sign."
+      },
+      {
+        "speaker": "Trans. Agent",
+        "text": "When it comes by, wave and the driver will pick you up."
+      },
+      {
+        "speaker": "Maria",
+        "text": "How much does it cost?"
+      },
+      {
+        "speaker": "Trans. Agent",
+        "text": "It's a courtesy shuttle, so it's free.  You can tip the driver, if you want."
+      },
+      {
+        "speaker": "Maria",
+        "text": "Thank you for your help."
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "travel_06",
+  "slug": "06_renting_a_car",
+  "title": "Renting a Car",
+  "category": "Travel",
+  "category_slug": "travel",
+  "book_page": 12,
+  "pdf_page": 20,
+  "speakers": [
+    "Alex",
+    "Maria",
+    "Rental Agent"
+  ],
+  "story": {
+    "protagonist": "Alex",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "I'd like to rent a car for several weeks."
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "Do you have a reservation?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "No, I don't."
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "All right, I'll see what we have available.  Would you like a subcompact, compact, mid- sized, or luxury car?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I don't need much room, just good fuel economy and safety.  What do you recommend?"
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "I have a minivan ready.  Would that be all right?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "Fine.  How much does it cost?"
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "Well, if you're renting for a week or more, I would recommend our unlimited mileage plan."
+      },
+      {
+        "speaker": "Alex",
+        "text": "How does it work?"
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "You pay a flat rate for the week and you can drive as much as you want."
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "You can also drop off the car at any of our agencies nationwide."
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "You'll start off with a full tank of gas. Try to fill it up just before you drop off the car,"
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "Because we charge more than a regular gas station."
+      },
+      {
+        "speaker": "Alex",
+        "text": "OK, I'll take it.  Where do I sign?"
+      }
+    ]
+  },
+  "action": {
+    "protagonist": "Maria",
+    "turn_count": 14,
+    "turns": [
+      {
+        "speaker": "Maria",
+        "text": "I'd like to rent a car for several weeks."
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "Do you have a reservation?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "No, I don't."
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "All right, I'll see what we have available.  Would you like a subcompact, compact, mid- sized, or luxury car?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "I don't need much room, just good fuel economy and safety.  What do you recommend?"
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "I have a Chevrolet Caprice ready.  Would that be all right?"
+      },
+      {
+        "speaker": "Maria",
+        "text": "Fine.  How much does it cost?"
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "Well, if you're renting for a week or more, I would recommend our unlimited mileage plan."
+      },
+      {
+        "speaker": "Maria",
+        "text": "How does it work?"
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "You pay a flat rate for the week and you can drive as much as you want."
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "You can also drop off the car at any of our agencies nationwide."
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "You'll start off with a full tank of gas. Try to fill it up just before you drop off the car,"
+      },
+      {
+        "speaker": "Rental Agent",
+        "text": "Because we charge more than a regular gas station."
+      },
+      {
+        "speaker": "Maria",
+        "text": "OK, I'll take it.  Where do I sign?"
+      }
+    ]
+  }
+}
