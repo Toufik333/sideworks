@@ -1,0 +1,4462 @@
+{
+  "metadata": {
+    "source": "Workbook.pdf",
+    "title": "Learn To Speak English - Conversation Dataset",
+    "total_modules": 35,
+    "categories": [
+      "basic_phrases",
+      "travel",
+      "business",
+      "everyday_life"
+    ],
+    "total_dialogues": 30,
+    "total_basic_modules": 5,
+    "total_loaded": 35,
+    "generated_at": "2026-09-12T12:19:55.555Z"
+  },
+  "items": [
+    {
+      "id": "basics_01",
+      "type": "basic_phrases",
+      "title": "Greetings and Farewells",
+      "category": "Basic Phrases",
+      "category_slug": "basic_phrases",
+      "book_page": 1,
+      "phrase_count": 18,
+      "json_path": "basic_phrases/01_greetings_and_farewells.json",
+      "md_path": "basic_phrases/01_greetings_and_farewells.md",
+      "slug": "01_greetings_and_farewells",
+      "pdf_page": 9,
+      "sections": [
+        {
+          "subheading": "WHAT TO SAY FIRST",
+          "phrases": [
+            "Hi.",
+            "Hello.",
+            "Good morning.",
+            "Good evening."
+          ]
+        },
+        {
+          "subheading": "I'M OK, YOU'RE OK",
+          "phrases": [
+            "How are you?",
+            "How's it going?",
+            "What's up?",
+            "Fine, thanks.",
+            "OK.",
+            "Pretty good.",
+            "I'm all right.",
+            "Nothing much.",
+            "And you?"
+          ]
+        },
+        {
+          "subheading": "WHAT TO SAY LAST",
+          "phrases": [
+            "Bye.",
+            "Good bye.",
+            "See you later.",
+            "Sorry, I have to go now.",
+            "Good night."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basics_02",
+      "type": "basic_phrases",
+      "title": "Getting Information",
+      "category": "Basic Phrases",
+      "category_slug": "basic_phrases",
+      "book_page": 2,
+      "phrase_count": 27,
+      "json_path": "basic_phrases/02_getting_information.json",
+      "md_path": "basic_phrases/02_getting_information.md",
+      "slug": "02_getting_information",
+      "pdf_page": 10,
+      "sections": [
+        {
+          "subheading": "EXCUSE YOURSELF",
+          "phrases": [
+            "Excuse me.",
+            "I'm sorry.",
+            "Pardon me?",
+            "Where is the post office?",
+            "It's over there."
+          ]
+        },
+        {
+          "subheading": "COPING IN ENGLISH",
+          "phrases": [
+            "What does \"windshield wiper\" mean?",
+            "It means \"....\"",
+            "What is this for?",
+            "This is for writing.",
+            "How do you say \"te quiero\" in English?",
+            "\"I love you.\"",
+            "Your English is very good.",
+            "Can you speak more slowly, please?",
+            "I don't understand.",
+            "Do you speak English?"
+          ]
+        },
+        {
+          "subheading": "LITTLE THINGS MEAN A LOT",
+          "phrases": [
+            "A little.",
+            "Sure.",
+            "Yes.",
+            "No.",
+            "I don't know.",
+            "Please.",
+            "Thank you.",
+            "You're welcome.",
+            "No problem.",
+            "OK.",
+            "By the way...",
+            "Well..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basics_03",
+      "type": "basic_phrases",
+      "title": "Introductions",
+      "category": "Basic Phrases",
+      "category_slug": "basic_phrases",
+      "book_page": 3,
+      "phrase_count": 26,
+      "json_path": "basic_phrases/03_introductions.json",
+      "md_path": "basic_phrases/03_introductions.md",
+      "slug": "03_introductions",
+      "pdf_page": 11,
+      "sections": [
+        {
+          "subheading": "INTRODUCTIONS",
+          "phrases": [
+            "This is Ms. Robinson.",
+            "I'd like you to meet some of my friends.",
+            "Nice to meet you.",
+            "My pleasure.",
+            "Do you know Mary?",
+            "How do you do.",
+            "I'm Michael.",
+            "What's your name?",
+            "My name is Mary.",
+            "Call me Jessica.",
+            "It was nice meeting you."
+          ]
+        },
+        {
+          "subheading": "BEING ABROAD",
+          "phrases": [
+            "Where are you from?",
+            "I'm from the United States.",
+            "I come from France.",
+            "I live in Mexico.",
+            "Are you \"American\"?",
+            "Yes, I am.",
+            "No, I'm Canadian.",
+            "How long are you staying?",
+            "Two weeks.",
+            "Just a few days.",
+            "One month.",
+            "How do you like it here?",
+            "I love it.",
+            "It's great.",
+            "It's...different."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basics_04",
+      "type": "basic_phrases",
+      "title": "Getting Acquainted",
+      "category": "Basic Phrases",
+      "category_slug": "basic_phrases",
+      "book_page": 4,
+      "phrase_count": 30,
+      "json_path": "basic_phrases/04_getting_acquainted.json",
+      "md_path": "basic_phrases/04_getting_acquainted.md",
+      "slug": "04_getting_acquainted",
+      "pdf_page": 12,
+      "sections": [
+        {
+          "subheading": "I LOVE MY JOB",
+          "phrases": [
+            "What do you do?",
+            "I'm an engineer.",
+            "I work with computers.",
+            "I'm married with three kids.",
+            "I'm a model.",
+            "You're very handsome.",
+            "Do you like your job?",
+            "Not really...it's boring.",
+            "It's all right."
+          ]
+        },
+        {
+          "subheading": "I LOVE SCHOOL",
+          "phrases": [
+            "Are you a student?",
+            "I'm in law school.",
+            "What are you studying?",
+            "I'm a Business major.",
+            "Biology."
+          ]
+        },
+        {
+          "subheading": "MOST OF ALL, I LOVE FUN",
+          "phrases": [
+            "What do you do for fun?",
+            "I like to go hiking.",
+            "I like to travel.",
+            "I listen to music.",
+            "What kind of music do you like?",
+            "I like all music except opera.",
+            "I'm into R&B.",
+            "How about you?",
+            "Really.",
+            "That sounds great.",
+            "Too bad.",
+            "Do you like sports?",
+            "Yes, I do.",
+            "No, I don't.",
+            "I like to play tennis.",
+            "Me too."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basics_05",
+      "type": "basic_phrases",
+      "title": "Making Friends",
+      "category": "Basic Phrases",
+      "category_slug": "basic_phrases",
+      "book_page": 5,
+      "phrase_count": 28,
+      "json_path": "basic_phrases/05_making_friends.json",
+      "md_path": "basic_phrases/05_making_friends.md",
+      "slug": "05_making_friends",
+      "pdf_page": 13,
+      "sections": [
+        {
+          "subheading": "FOOD OR DRINK ANYBODY?",
+          "phrases": [
+            "Are you thirsty?",
+            "What would you like to drink?",
+            "Would you like something to drink?",
+            "No, but I'm hungry.",
+            "I'd like a beer, please.",
+            "A cup of coffee, please.",
+            "Nothing for me.",
+            "Let's go get something to eat."
+          ]
+        },
+        {
+          "subheading": "WHO'S THAT?",
+          "phrases": [
+            "Who is that?",
+            "That is the president of the company."
+          ]
+        },
+        {
+          "subheading": "TELL ME ABOUT YOU",
+          "phrases": [
+            "Are you married?",
+            "No, I'm not. (married)",
+            "No, I'm single.",
+            "Yes, and very happily.",
+            "What's it to you?",
+            "I'm just curious.",
+            "Do you have kids?",
+            "Do you have any brothers and sisters?",
+            "Yes, a daughter.",
+            "No, but I'd like to someday.",
+            "I have a younger sister.",
+            "How old are you?",
+            "Twenty-two.",
+            "I'm thirty-one years old.",
+            "I'll be seventeen next month.",
+            "Guess."
+          ]
+        },
+        {
+          "subheading": "LET'S DO THIS AGAIN",
+          "phrases": [
+            "Would you like to go out sometime?",
+            "How about tomorrow?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "travel_01",
+      "type": "dialogue",
+      "title": "Immigration and Customs",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 7,
+      "story_turns": 15,
+      "action_turns": 13,
+      "speakers": [
+        "Alex",
+        "Cust. Agent",
+        "Imm. Agent",
+        "Maria"
+      ],
+      "json_path": "travel/01_immigration_and_customs.json",
+      "md_path": "travel/01_immigration_and_customs.md",
+      "slug": "01_immigration_and_customs",
+      "pdf_page": 15,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 15,
+        "turns": [
+          {
+            "speaker": "Imm. Agent",
+            "text": "Good afternoon."
+          },
+          {
+            "speaker": "Imm. Agent",
+            "text": "May I see your passport please?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes, here it is, and here's my visa."
+          },
+          {
+            "speaker": "Imm. Agent",
+            "text": "Thank you.  You have a tourist visa for three months."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes, that's right.  I plan to travel some in the U.S."
+          },
+          {
+            "speaker": "Imm. Agent",
+            "text": "Where are you going?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'm going to spend some time in Atlanta."
+          },
+          {
+            "speaker": "Alex",
+            "text": "After that, I'm going to Washington, Chicago, and California."
+          },
+          {
+            "speaker": "Imm. Agent",
+            "text": "All right.  Enjoy your stay!"
+          },
+          {
+            "speaker": "Cust. Agent",
+            "text": "Hi!  Anything to declare?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Excuse me?  I don't understand."
+          },
+          {
+            "speaker": "Cust. Agent",
+            "text": "Do you have any valuables or alcohol to declare?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "No, nothing at all."
+          },
+          {
+            "speaker": "Cust. Agent",
+            "text": "O.K.  You can go ahead."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Thank you."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 13,
+        "turns": [
+          {
+            "speaker": "Imm. Agent",
+            "text": "Good afternoon.  May I see your passport please?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes, here it is, and here's my visa."
+          },
+          {
+            "speaker": "Imm. Agent",
+            "text": "Thank you.  You have a tourist visa for three months."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes, that's right.  I plan to travel some in the U.S."
+          },
+          {
+            "speaker": "Imm. Agent",
+            "text": "Where are you going?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I'm going to spend some time in Atlanta.  After that, I'm going to Washington, Chicago, and California."
+          },
+          {
+            "speaker": "Imm. Agent",
+            "text": "All right.  Enjoy your stay!"
+          },
+          {
+            "speaker": "Cust. Agent",
+            "text": "Hi!  Anything to declare?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Excuse me?  I don't understand."
+          },
+          {
+            "speaker": "Cust. Agent",
+            "text": "Do you have any valuables or alcohol to declare?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "No, nothing at all."
+          },
+          {
+            "speaker": "Cust. Agent",
+            "text": "O.K.  You can go ahead."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Thank you."
+          }
+        ]
+      }
+    },
+    {
+      "id": "travel_02",
+      "type": "dialogue",
+      "title": "Changing Money",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 8,
+      "story_turns": 11,
+      "action_turns": 10,
+      "speakers": [
+        "Alex",
+        "Bank Teller",
+        "Maria"
+      ],
+      "json_path": "travel/02_changing_money.json",
+      "md_path": "travel/02_changing_money.md",
+      "slug": "02_changing_money",
+      "pdf_page": 16,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 11,
+        "turns": [
+          {
+            "speaker": "Alex",
+            "text": "Hello.  I'd like to change some money into U.S. currency, please."
+          },
+          {
+            "speaker": "Bank Teller",
+            "text": "Certainly.  Do you have cash or traveler's checks?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Traveler's checks."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Here they are."
+          },
+          {
+            "speaker": "Bank Teller",
+            "text": "May I see your passport please?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Of course."
+          },
+          {
+            "speaker": "Bank Teller",
+            "text": "Let's see.  That adds up to $1,250.00."
+          },
+          {
+            "speaker": "Bank Teller",
+            "text": "Would you like it in any special denomination?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I beg your pardon?"
+          },
+          {
+            "speaker": "Bank Teller",
+            "text": "How would you like your money?  In twenties, fifties, or hundred dollar bills?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "A hundred dollars in twenties and the rest in hundred dollar bills, please."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 10,
+        "turns": [
+          {
+            "speaker": "Maria",
+            "text": "Hello.  I'd like to change some money into U.S. currency, please."
+          },
+          {
+            "speaker": "Bank Teller",
+            "text": "Certainly.  Do you have cash or traveler's checks?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Traveler's checks."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Here they are."
+          },
+          {
+            "speaker": "Bank Teller",
+            "text": "May I see your passport please?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Of course."
+          },
+          {
+            "speaker": "Bank Teller",
+            "text": "Let's see.  That adds up to $1,250.00.  Would you like it in any special denomination?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I beg your pardon?"
+          },
+          {
+            "speaker": "Bank Teller",
+            "text": "How would you like your money?  In twenties, fifties, or hundred dollar bills?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "A hundred dollars in twenties and the rest in hundred dollar bills, please."
+          }
+        ]
+      }
+    },
+    {
+      "id": "travel_03",
+      "type": "dialogue",
+      "title": "Public Transportation",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 9,
+      "story_turns": 14,
+      "action_turns": 12,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Trans. Agent"
+      ],
+      "json_path": "travel/03_public_transportation.json",
+      "md_path": "travel/03_public_transportation.md",
+      "slug": "03_public_transportation",
+      "pdf_page": 17,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Trans. Agent",
+            "text": "May I help you?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes, thanks."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'm staying at the Peachtree Plaza in town. What's the best way to get there?"
+          },
+          {
+            "speaker": "Trans. Agent",
+            "text": "You can take a cab, bus, limo, or hotel shuttle."
+          },
+          {
+            "speaker": "Alex",
+            "text": "What do you recommend?"
+          },
+          {
+            "speaker": "Trans. Agent",
+            "text": "That depends.  A cab is faster but more expensive."
+          },
+          {
+            "speaker": "Trans. Agent",
+            "text": "The bus is cheaper but a little slow."
+          },
+          {
+            "speaker": "Trans. Agent",
+            "text": "It would probably be a good idea to take your hotel shuttle."
+          },
+          {
+            "speaker": "Alex",
+            "text": "All right.  Where do I catch it?"
+          },
+          {
+            "speaker": "Trans. Agent",
+            "text": "Just go through those doors and look for the shuttle sign."
+          },
+          {
+            "speaker": "Trans. Agent",
+            "text": "When it comes by, wave and the driver will pick you up."
+          },
+          {
+            "speaker": "Alex",
+            "text": "How much does it cost?"
+          },
+          {
+            "speaker": "Trans. Agent",
+            "text": "It's a courtesy shuttle, so it's free. You can tip the driver, if you want."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Thank you for your help."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 12,
+        "turns": [
+          {
+            "speaker": "Trans. Agent",
+            "text": "May I help you?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes, thanks.  I'm staying at the Peachtree Plaza in town.  What's the best way to get there?"
+          },
+          {
+            "speaker": "Trans. Agent",
+            "text": "You can take a cab, bus, limo, or hotel shuttle."
+          },
+          {
+            "speaker": "Maria",
+            "text": "What do you recommend?"
+          },
+          {
+            "speaker": "Trans. Agent",
+            "text": "That depends.  A cab is faster but more expensive.  The bus is cheaper but a little slow."
+          },
+          {
+            "speaker": "Trans. Agent",
+            "text": "It would probably be a good idea to take your hotel shuttle."
+          },
+          {
+            "speaker": "Maria",
+            "text": "All right.  Where do I catch it?"
+          },
+          {
+            "speaker": "Trans. Agent",
+            "text": "Just go through those doors and look for the shuttle sign."
+          },
+          {
+            "speaker": "Trans. Agent",
+            "text": "When it comes by, wave and the driver will pick you up."
+          },
+          {
+            "speaker": "Maria",
+            "text": "How much does it cost?"
+          },
+          {
+            "speaker": "Trans. Agent",
+            "text": "It's a courtesy shuttle, so it's free.  You can tip the driver, if you want."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Thank you for your help."
+          }
+        ]
+      }
+    },
+    {
+      "id": "travel_04",
+      "type": "dialogue",
+      "title": "Checking into a Hotel",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 10,
+      "story_turns": 20,
+      "action_turns": 15,
+      "speakers": [
+        "Alex",
+        "Desk Clerk",
+        "Maria"
+      ],
+      "json_path": "travel/04_checking_into_a_hotel.json",
+      "md_path": "travel/04_checking_into_a_hotel.md",
+      "slug": "04_checking_into_a_hotel",
+      "pdf_page": 18,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 20,
+        "turns": [
+          {
+            "speaker": "Desk Clerk",
+            "text": "Welcome to the Peachtree Plaza.  Do you have a reservation?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes, I do.  I'll be staying for two or three days."
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "What is your name?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Alex Smith."
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "Are you here for business or pleasure?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Could you please speak more slowly?"
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "Is this a business trip or just a vacation?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Both, actually."
+          },
+          {
+            "speaker": "Alex",
+            "text": "My uncle died recently in Atlanta.  I've come to take care of his estate."
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "I'm sorry for your loss."
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "We'll make your stay here as worry-free as possible."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Thank you."
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "We have room 758 reserved for you.  Will you be paying with cash or a credit card?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "A credit card.  Here it is."
+          },
+          {
+            "speaker": "Alex",
+            "text": "What's the rate?"
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "$129.00 per night.  There's also a complimentary continental breakfast."
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "I need to make an imprint of your credit card."
+          },
+          {
+            "speaker": "Alex",
+            "text": "How do I get to my room?"
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "Take the elevator on the right to the seventh floor, and turn to your left after you exit the elevator."
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "The room will be on your right.  A bellman will bring up your bags."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 15,
+        "turns": [
+          {
+            "speaker": "Desk Clerk",
+            "text": "Welcome to the Peachtree Plaza.  Do you have a reservation?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes, I do.  I'll be staying for two or three days."
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "Are you here for business or pleasure?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Could you please speak more slowly?"
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "Is this a business trip or just a vacation?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Both, actually.  My aunt died recently in Atlanta.  I've come to take care of her estate."
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "I'm sorry for your loss.  We'll make your stay here as worry-free as possible."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Thank you."
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "We have room 758 reserved for you.  Will you be paying with cash or a credit card?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "A credit card.  Here it is.  What's the rate?"
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "$129.00 per night.  There's also a complimentary continental breakfast."
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "I need to make an imprint of your credit card."
+          },
+          {
+            "speaker": "Maria",
+            "text": "How do I get to my room?"
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "Take the elevator on the right to the seventh floor, and turn to your left after you exit the elevator."
+          },
+          {
+            "speaker": "Desk Clerk",
+            "text": "The room will be on your right.  A bellman will bring up your bags."
+          }
+        ]
+      }
+    },
+    {
+      "id": "travel_05",
+      "type": "dialogue",
+      "title": "Making a Phone Call",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 11,
+      "story_turns": 10,
+      "action_turns": 9,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Operator"
+      ],
+      "json_path": "travel/05_making_a_phone_call.json",
+      "md_path": "travel/05_making_a_phone_call.md",
+      "slug": "05_making_a_phone_call",
+      "pdf_page": 19,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 10,
+        "turns": [
+          {
+            "speaker": "Operator",
+            "text": "How may I help you?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'd like to make an international call, please."
+          },
+          {
+            "speaker": "Operator",
+            "text": "You can dial directly from your room if you like."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'm sorry, I don't understand what to do."
+          },
+          {
+            "speaker": "Operator",
+            "text": "Just hang up, then dial 011, your country and city codes, and your number."
+          },
+          {
+            "speaker": "Alex",
+            "text": "O.K.  Thanks for your help."
+          },
+          {
+            "speaker": "Operator",
+            "text": "You're welcome.  Would you like to charge the call to your room or pay with a credit card?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "To my room."
+          },
+          {
+            "speaker": "Operator",
+            "text": "All right.  I'll take care of it for you."
+          },
+          {
+            "speaker": "Operator",
+            "text": "Have a nice evening."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 9,
+        "turns": [
+          {
+            "speaker": "Operator",
+            "text": "How may I help you?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I'd like to make an international call, please."
+          },
+          {
+            "speaker": "Operator",
+            "text": "You can dial directly from your room if you like."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I'm sorry, I don't understand what to do."
+          },
+          {
+            "speaker": "Operator",
+            "text": "Just hang up, then dial 011, your country and city codes, and your number."
+          },
+          {
+            "speaker": "Maria",
+            "text": "O.K.  Thanks for your help."
+          },
+          {
+            "speaker": "Operator",
+            "text": "You're welcome.  Would you like to charge the call to your room or pay with a credit card?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "To my room."
+          },
+          {
+            "speaker": "Operator",
+            "text": "All right.  I'll take care of it for you.  Have a nice evening."
+          }
+        ]
+      }
+    },
+    {
+      "id": "travel_06",
+      "type": "dialogue",
+      "title": "Renting a Car",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 12,
+      "story_turns": 14,
+      "action_turns": 14,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Rental Agent"
+      ],
+      "json_path": "travel/06_renting_a_car.json",
+      "md_path": "travel/06_renting_a_car.md",
+      "slug": "06_renting_a_car",
+      "pdf_page": 20,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Alex",
+            "text": "I'd like to rent a car for several weeks."
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "Do you have a reservation?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "No, I don't."
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "All right, I'll see what we have available.  Would you like a subcompact, compact, mid- sized, or luxury car?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I don't need much room, just good fuel economy and safety.  What do you recommend?"
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "I have a minivan ready.  Would that be all right?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Fine.  How much does it cost?"
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "Well, if you're renting for a week or more, I would recommend our unlimited mileage plan."
+          },
+          {
+            "speaker": "Alex",
+            "text": "How does it work?"
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "You pay a flat rate for the week and you can drive as much as you want."
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "You can also drop off the car at any of our agencies nationwide."
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "You'll start off with a full tank of gas. Try to fill it up just before you drop off the car,"
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "Because we charge more than a regular gas station."
+          },
+          {
+            "speaker": "Alex",
+            "text": "OK, I'll take it.  Where do I sign?"
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Maria",
+            "text": "I'd like to rent a car for several weeks."
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "Do you have a reservation?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "No, I don't."
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "All right, I'll see what we have available.  Would you like a subcompact, compact, mid- sized, or luxury car?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I don't need much room, just good fuel economy and safety.  What do you recommend?"
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "I have a Chevrolet Caprice ready.  Would that be all right?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Fine.  How much does it cost?"
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "Well, if you're renting for a week or more, I would recommend our unlimited mileage plan."
+          },
+          {
+            "speaker": "Maria",
+            "text": "How does it work?"
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "You pay a flat rate for the week and you can drive as much as you want."
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "You can also drop off the car at any of our agencies nationwide."
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "You'll start off with a full tank of gas. Try to fill it up just before you drop off the car,"
+          },
+          {
+            "speaker": "Rental Agent",
+            "text": "Because we charge more than a regular gas station."
+          },
+          {
+            "speaker": "Maria",
+            "text": "OK, I'll take it.  Where do I sign?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "travel_07",
+      "type": "dialogue",
+      "title": "Asking for Directions",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 13,
+      "story_turns": 16,
+      "action_turns": 17,
+      "speakers": [
+        "AAA Agent",
+        "Alex",
+        "Maria"
+      ],
+      "json_path": "travel/07_asking_for_directions.json",
+      "md_path": "travel/07_asking_for_directions.md",
+      "slug": "07_asking_for_directions",
+      "pdf_page": 21,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 16,
+        "turns": [
+          {
+            "speaker": "AAA Agent",
+            "text": "Good morning.  Can I help you?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'm trying to figure out the best way to get to Washington, D.C."
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "Are you driving or flying?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'm driving.  My car's parked outside."
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "You have two options.  The first is to take Interstate 85 north through Georgia, South Carolina, North Carolina, and Virginia."
+          },
+          {
+            "speaker": "Alex",
+            "text": "What's the other option?"
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "You could also take I-75 north through Georgia into Tennessee.  In Tennessee, you pick up I-81 which will take you into Virginia."
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "You then take I-66 to Washington."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Is there a difference in distance between the two?"
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "I-85 is somewhat shorter, but it's not as scenic, and there's usually a lot more traffic."
+          },
+          {
+            "speaker": "Alex",
+            "text": "How do I pick up I-85 in Atlanta?"
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "Just head north on the freeway until you reach the I-285 beltway.  Then follow the signs."
+          },
+          {
+            "speaker": "Alex",
+            "text": "By the way, do you have any information about the Washington, D.C. area?"
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "Sure.  Here's a packet of brochures."
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "Do you need a hotel reservation?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "No thanks.  I've already made one."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 17,
+        "turns": [
+          {
+            "speaker": "AAA Agent",
+            "text": "Good morning.  Can I help you?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I'm trying to figure out the best way to get to Washington, D.C."
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "Are you driving or flying?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I'm driving.  My car's parked outside."
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "You have two options.  The first is to take Interstate 85 north... AAA Agent through Georgia, South Carolina, North Carolina, and Virginia."
+          },
+          {
+            "speaker": "Maria",
+            "text": "What's the other option?"
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "You could also take I-75 north through Georgia into Tennessee."
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "In Tennessee, you pick up I-81 which will take you into Virginia."
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "You then take I-66 to Washington."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Is there a difference in distance between the two?"
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "I-85 is somewhat shorter, but it's not as scenic, and there's usually a lot more traffic."
+          },
+          {
+            "speaker": "Maria",
+            "text": "How do I pick up I-85 in Atlanta?"
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "Just head north on the freeway until you reach the I-285 beltway."
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "Then follow the signs."
+          },
+          {
+            "speaker": "Maria",
+            "text": "By the way, do you have any information about the Washington, D.C. area?"
+          },
+          {
+            "speaker": "AAA Agent",
+            "text": "Sure.  Here's a packet of brochures.  Do you need a hotel reservation?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "No thanks.  I've already made one."
+          }
+        ]
+      }
+    },
+    {
+      "id": "travel_08",
+      "type": "dialogue",
+      "title": "A Flight to the West Coast",
+      "category": "Travel",
+      "category_slug": "travel",
+      "book_page": 14,
+      "story_turns": 14,
+      "action_turns": 10,
+      "speakers": [
+        "Alex",
+        "Flight Attndt.",
+        "Maria",
+        "Ticket Agent"
+      ],
+      "json_path": "travel/08_a_flight_to_the_west_coast.json",
+      "md_path": "travel/08_a_flight_to_the_west_coast.md",
+      "slug": "08_a_flight_to_the_west_coast",
+      "pdf_page": 22,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Ticket Agent",
+            "text": "A ticket to San Francisco."
+          },
+          {
+            "speaker": "Ticket Agent",
+            "text": "How many pieces of luggage will you be checking?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Just two."
+          },
+          {
+            "speaker": "Alex",
+            "text": "May I have an aisle seat, please?"
+          },
+          {
+            "speaker": "Ticket Agent",
+            "text": "Yes, seat 12-C in the coach section."
+          },
+          {
+            "speaker": "Ticket Agent",
+            "text": "You'll be boarding in about 30 minutes from Gate 16."
+          },
+          {
+            "speaker": "Flight Attndt.",
+            "text": "Good morning.  Can I offer you something to drink?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Coffee, please.  No cream or sugar."
+          },
+          {
+            "speaker": "Flight Attndt.",
+            "text": "Today we'll be serving lunch."
+          },
+          {
+            "speaker": "Alex",
+            "text": "How long will it take to get to San Francisco?"
+          },
+          {
+            "speaker": "Flight Attndt.",
+            "text": "About four hours."
+          },
+          {
+            "speaker": "Flight Attndt.",
+            "text": "Would you like a newspaper or magazine?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "No thanks, I brought a book."
+          },
+          {
+            "speaker": "Alex",
+            "text": "It's all about U.S. history  --  and it's fascinating!"
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 10,
+        "turns": [
+          {
+            "speaker": "Ticket Agent",
+            "text": "A ticket to San Francisco.  How many pieces of luggage will you be checking?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Just two.  May I have an aisle seat, please?"
+          },
+          {
+            "speaker": "Ticket Agent",
+            "text": "Yes, seat 12-C in the coach section."
+          },
+          {
+            "speaker": "Ticket Agent",
+            "text": "You'll be boarding in about 30 minutes from Gate 16."
+          },
+          {
+            "speaker": "Flight Attndt.",
+            "text": "Good morning.  Can I offer you something to drink?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Coffee, please.  No cream or sugar."
+          },
+          {
+            "speaker": "Flight Attndt.",
+            "text": "Today we'll be serving lunch."
+          },
+          {
+            "speaker": "Maria",
+            "text": "How long will it take to get to San Francisco?"
+          },
+          {
+            "speaker": "Flight Attndt.",
+            "text": "About four hours.  Would you like a newspaper or magazine?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "No thanks, I brought a book.  It's all about U.S. history  --  and it's fascinating!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "business_09",
+      "type": "dialogue",
+      "title": "Making an Appointment",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 15,
+      "story_turns": 14,
+      "action_turns": 13,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Mr. Young",
+        "Secretary"
+      ],
+      "json_path": "business/09_making_an_appointment.json",
+      "md_path": "business/09_making_an_appointment.md",
+      "slug": "09_making_an_appointment",
+      "pdf_page": 23,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Secretary",
+            "text": "Good morning, Haskell, Cleaver, and Young."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'd like to speak with Mr. Young, please."
+          },
+          {
+            "speaker": "Secretary",
+            "text": "Who's calling, please?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'm related to Thomas Smith."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Mr. Young asked me to get in touch when I arrived in the U.S."
+          },
+          {
+            "speaker": "Secretary",
+            "text": "Please hold."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "I'm looking forward to meeting you.  Can you come by tomorrow at 10 a.m.?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes, I think so."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Where are you located?"
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Our offices are just behind the State Capitol building."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "You can walk here from your hotel."
+          },
+          {
+            "speaker": "Alex",
+            "text": "What time should I leave the hotel?"
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Oh, maybe around 9:30.  It should only take about twenty minutes on foot."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Thanks.  I'll see you tomorrow morning."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 13,
+        "turns": [
+          {
+            "speaker": "Secretary",
+            "text": "Good morning, Haskell, Cleaver, and Young."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I'd like to speak with Mr. Young, please."
+          },
+          {
+            "speaker": "Secretary",
+            "text": "Who's calling, please?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I'm related to Stephanie Garner."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Mr. Young asked me to get in touch when I arrived in the U.S."
+          },
+          {
+            "speaker": "Secretary",
+            "text": "Please hold."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "I'm looking forward to meeting you.  Can you come by tomorrow at 10 a.m.?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes, I think so.  Where are you located?"
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Our offices are just behind the State Capitol building."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "You can walk here from your hotel."
+          },
+          {
+            "speaker": "Maria",
+            "text": "What time should I leave the hotel?"
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Oh, maybe around 9:30.  It should only take about twenty minutes on foot."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Thanks.  I'll see you tomorrow morning."
+          }
+        ]
+      }
+    },
+    {
+      "id": "business_10",
+      "type": "dialogue",
+      "title": "Meeting an Attorney",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 16,
+      "story_turns": 15,
+      "action_turns": 14,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Mr. Young"
+      ],
+      "json_path": "business/10_meeting_an_attorney.json",
+      "md_path": "business/10_meeting_an_attorney.md",
+      "slug": "10_meeting_an_attorney",
+      "pdf_page": 24,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 15,
+        "turns": [
+          {
+            "speaker": "Mr. Young",
+            "text": "Your Uncle Thomas was a fine man.  He certainly thought a lot of you."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "As you may know, he had no direct descendants,  so he wanted to leave you the bulk of his estate."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I can't believe it.  He didn't come home to visit very often."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Well, it's right here in his will."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "You can claim your inheritance as soon as you meet the stated requirements."
+          },
+          {
+            "speaker": "Alex",
+            "text": "What requirements?"
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "After immigrating to the U.S., your uncle fell in love with his adopted country."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "He was especially fond of Atlanta, Washington, Chicago, and San Francisco."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "He wanted you to visit some of the places that he enjoyed so much."
+          },
+          {
+            "speaker": "Alex",
+            "text": "That seems easy enough.  Anything else?"
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Here are sealed envelopes with instructions about each place."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "When you arrive in Washington, for example, open that one.  Then you'll know what to do."
+          },
+          {
+            "speaker": "Alex",
+            "text": "This is all very strange."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Yes, it's strange, but worth the trouble, I think."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "When you finish your \"treasure hunt\" and return to Atlanta, I'll give you your check."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Mr. Young",
+            "text": "Your Aunt Stephanie was a fine lady.  She certainly thought a lot of you."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "As you may know, she had no direct descendants,  so she wanted to leave you the bulk of her estate."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I can't believe it.  She didn't come home to visit very often."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Well, it's right here in her will.  You can claim your inheritance as soon as you meet the stated requirements."
+          },
+          {
+            "speaker": "Maria",
+            "text": "What requirements?"
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "After immigrating to the U.S., your aunt fell in love with her adopted country."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "She was especially fond of Atlanta, Washington, Chicago, and San Francisco."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "She wanted you to visit some of the places that she enjoyed so much."
+          },
+          {
+            "speaker": "Maria",
+            "text": "That seems easy enough.  Anything else?"
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Here are sealed envelopes with instructions about each place."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "When you arrive in Washington, for example, open that one.  Then you'll know what to do."
+          },
+          {
+            "speaker": "Maria",
+            "text": "This is all very strange."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Yes, it's strange, but worth the trouble, I think."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "When you finish your \"treasure hunt\" and return to Atlanta, I'll give you your check."
+          }
+        ]
+      }
+    },
+    {
+      "id": "business_11",
+      "type": "dialogue",
+      "title": "Applying for a Credit Card",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 17,
+      "story_turns": 17,
+      "action_turns": 17,
+      "speakers": [
+        "Alex",
+        "Credit Empl.",
+        "Maria"
+      ],
+      "json_path": "business/11_applying_for_a_credit_card.json",
+      "md_path": "business/11_applying_for_a_credit_card.md",
+      "slug": "11_applying_for_a_credit_card",
+      "pdf_page": 25,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 17,
+        "turns": [
+          {
+            "speaker": "Credit Empl.",
+            "text": "Are you applying for a charge account?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes.  How long will it take for approval?"
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "Only a few weeks.  Have you filled out the application form yet?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Not entirely.  I'm not a U.S. citizen."
+          },
+          {
+            "speaker": "Alex",
+            "text": "My bank and previous charge accounts are all abroad.  What should I do?"
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "I don't think there'll be a problem.  Just write down the name and number of your accounts at home."
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "We'll let our credit office work out the details."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Is there a charge to use the card?"
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "There's no charge for the card itself."
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "You pay a small amount of interest on the remaining balance at the end of each month."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Is there a limit on what I can charge?"
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "We'll start you off with a $1,200 maximum."
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "If your credit history is good, and you need to increase your line, we can usually do it."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Great.  When can I start using it?"
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "We should have approval within ten days.  Where shall we mail your card?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "To this address."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'm having all my mail forwarded to my attorney's office while I'm out of town."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 17,
+        "turns": [
+          {
+            "speaker": "Credit Empl.",
+            "text": "Are you applying for a charge account?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes.  How long will it take for approval?"
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "Only a few weeks.  Have you filled out the application form yet?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Not entirely.  I'm not a U.S. citizen."
+          },
+          {
+            "speaker": "Maria",
+            "text": "My bank and previous charge accounts are all abroad.  What should I do?"
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "I don't think there'll be a problem.  Just write down the name and number of your accounts at home."
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "We'll let our credit office work out the details."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Is there a charge to use the card?"
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "There's no charge for the card itself."
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "You pay a small amount of interest on the remaining balance at the end of each month."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Is there a limit on what I can charge?"
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "We'll start you off with a $1,200 maximum."
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "If your credit history is good, and you need to increase your line, we can usually do it."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Great.  When can I start using it?"
+          },
+          {
+            "speaker": "Credit Empl.",
+            "text": "We should have approval within ten days.  Where shall we mail your card?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "To this address."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I'm having all my mail forwarded to my attorney's office while I'm out of town."
+          }
+        ]
+      }
+    },
+    {
+      "id": "business_12",
+      "type": "dialogue",
+      "title": "A Washington Traffic Jam",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 18,
+      "story_turns": 11,
+      "action_turns": 11,
+      "speakers": [
+        "Alex",
+        "Maria"
+      ],
+      "json_path": "business/12_a_washington_traffic_jam.json",
+      "md_path": "business/12_a_washington_traffic_jam.md",
+      "slug": "12_a_washington_traffic_jam",
+      "pdf_page": 26,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 11,
+        "turns": [
+          {
+            "speaker": "Alex",
+            "text": "\"My years in Washington, D.C. taught me so much about American history."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I therefore instruct my nephew to do the following while he is in Washington:"
+          },
+          {
+            "speaker": "Alex",
+            "text": "1.  Visit Georgetown where I lived a number of years ago as a student."
+          },
+          {
+            "speaker": "Alex",
+            "text": "2.  Have dinner at Antonio's, my favorite Italian restaurant."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Request a menu and bring back a copy of the check as proof."
+          },
+          {
+            "speaker": "Alex",
+            "text": "3.  Visit the Smithsonian Institution.  Take a picture of Lindbergh's 'Spirit of St. Louis.'"
+          },
+          {
+            "speaker": "Alex",
+            "text": "4.  Visit the National Archives to view the Declaration of Independence and the Bill of Rights."
+          },
+          {
+            "speaker": "Alex",
+            "text": "5.  Drive through the National Arboretum, Washington's best-kept secret."
+          },
+          {
+            "speaker": "Alex",
+            "text": "6.  Finish by visiting the Lincoln Memorial and the U.S. Capitol."
+          },
+          {
+            "speaker": "Alex",
+            "text": "While I do not expect my nephew to prove that he visited all the places I have listed, I assume that he will follow my wishes."
+          },
+          {
+            "speaker": "Alex",
+            "text": "My hope is that he will learn as much about the U.S. as I did when I first moved here.\""
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 11,
+        "turns": [
+          {
+            "speaker": "Maria",
+            "text": "\"My years in Washington, D.C. taught me so much about American history."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I therefore instruct my niece to do the following while she is in Washington:"
+          },
+          {
+            "speaker": "Maria",
+            "text": "1.  Visit Georgetown where I lived a number of years ago as a student."
+          },
+          {
+            "speaker": "Maria",
+            "text": "2.  Have dinner at Antonio's, my favorite Italian restaurant."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Request a menu and bring back a copy of the check as proof."
+          },
+          {
+            "speaker": "Maria",
+            "text": "3.  Visit the Smithsonian Institution.  Take a picture of Lindbergh's 'Spirit of St. Louis.'"
+          },
+          {
+            "speaker": "Maria",
+            "text": "4.  Visit the National Archives to view the Declaration of Independence and the Bill of Rights."
+          },
+          {
+            "speaker": "Maria",
+            "text": "5.  Drive through the National Arboretum, Washington's best-kept secret."
+          },
+          {
+            "speaker": "Maria",
+            "text": "6.  Finish by visiting the Lincoln Memorial and the U.S. Capitol."
+          },
+          {
+            "speaker": "Maria",
+            "text": "While I do not expect my niece to prove that she visited all the places I have listed, I assume that she will follow my wishes."
+          },
+          {
+            "speaker": "Maria",
+            "text": "My hope is that she will learn as much about the U.S. as I did when I first moved here.\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "business_13",
+      "type": "dialogue",
+      "title": "An Invitation",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 19,
+      "story_turns": 14,
+      "action_turns": 10,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Mr. Jones",
+        "Mrs. Jones"
+      ],
+      "json_path": "business/13_an_invitation.json",
+      "md_path": "business/13_an_invitation.md",
+      "slug": "13_an_invitation",
+      "pdf_page": 27,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Mrs. Jones",
+            "text": "Good evening.  I'm Ellen Jones.  Won't you come in?"
+          },
+          {
+            "speaker": "Mrs. Jones",
+            "text": "What lovely flowers!  Thank you."
+          },
+          {
+            "speaker": "Mrs. Jones",
+            "text": "I'll call Michael.  Please make yourself at home."
+          },
+          {
+            "speaker": "Mr. Jones",
+            "text": "Hello, I'm so glad to meet you."
+          },
+          {
+            "speaker": "Mr. Jones",
+            "text": "Thomas told me so much about you.  Did you know you were his favorite?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "No.  I'm sorry I didn't get to see him again before he died."
+          },
+          {
+            "speaker": "Mr. Jones",
+            "text": "So, what brings you to Chicago?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Uncle Thomas wanted me to know more about the city."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Did he live around here?"
+          },
+          {
+            "speaker": "Mrs. Jones",
+            "text": "Yes, we became friends almost twenty years ago."
+          },
+          {
+            "speaker": "Mrs. Jones",
+            "text": "He had moved here from Washington."
+          },
+          {
+            "speaker": "Alex",
+            "text": "He left Chicago a few years later and moved to the West Coast."
+          },
+          {
+            "speaker": "Mr. Jones",
+            "text": "Chicago winters were too harsh for him.  He wanted more sun and warmer temperatures."
+          },
+          {
+            "speaker": "Mrs. Jones",
+            "text": "Dinner is ready."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 10,
+        "turns": [
+          {
+            "speaker": "Mrs. Jones",
+            "text": "Good evening.  I'm Ellen Jones.  Won't you come in?"
+          },
+          {
+            "speaker": "Mrs. Jones",
+            "text": "What lovely flowers!  Thank you.  I'll call Michael.  Please make yourself at home."
+          },
+          {
+            "speaker": "Mr. Jones",
+            "text": "Hello, I'm so glad to meet you.  Stephanie told me so much about you.  Did you know you were her favorite?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "No.  I'm sorry I didn't get to see her again before she died."
+          },
+          {
+            "speaker": "Mr. Jones",
+            "text": "So, what brings you to Chicago?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Aunt Stephanie wanted me to know more about the city.  Did she live around here?"
+          },
+          {
+            "speaker": "Mrs. Jones",
+            "text": "Yes, we became friends almost twenty years ago.  She had moved here from Washington."
+          },
+          {
+            "speaker": "Maria",
+            "text": "She left Chicago a few years later and moved to the West Coast."
+          },
+          {
+            "speaker": "Mr. Jones",
+            "text": "Chicago winters were too harsh for her.  She wanted more sun and warmer temperatures."
+          },
+          {
+            "speaker": "Mrs. Jones",
+            "text": "Dinner is ready."
+          }
+        ]
+      }
+    },
+    {
+      "id": "business_14",
+      "type": "dialogue",
+      "title": "California Dreaming",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 20,
+      "story_turns": 8,
+      "action_turns": 8,
+      "speakers": [
+        "Alex",
+        "Maria"
+      ],
+      "json_path": "business/14_california_dreaming.json",
+      "md_path": "business/14_california_dreaming.md",
+      "slug": "14_california_dreaming",
+      "pdf_page": 28,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 8,
+        "turns": [
+          {
+            "speaker": "Alex",
+            "text": "\"One of my favorite places in America is the area around Monterey, California."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I would like my nephew to visit Monterey the way I did, as a tourist.  He should do the following:"
+          },
+          {
+            "speaker": "Alex",
+            "text": "1.  Have lunch at a restaurant on Cannery Row.  Sit at a table overlooking the water."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Perhaps you'll be able to catch a glimpse of the famous sea otters."
+          },
+          {
+            "speaker": "Alex",
+            "text": "2.  Visit the Monterey Bay Aquarium."
+          },
+          {
+            "speaker": "Alex",
+            "text": "3.  Take the scenic 17 (Seventeen)-Mile Drive."
+          },
+          {
+            "speaker": "Alex",
+            "text": "4.  Drive on Highway 1 down to Big Sur for a splendid view of the rugged California coastline."
+          },
+          {
+            "speaker": "Alex",
+            "text": "5.  On the return drive to Monterey, spend a night at the quaint Lamp Lighter Inn in beautiful Carmel by the Sea.  Ask for the Hansel and Gretel cottage if you can get it.\""
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 8,
+        "turns": [
+          {
+            "speaker": "Maria",
+            "text": "\"One of my favorite places in America is the area around Monterey, California."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I would like my niece to visit Monterey the way I did, as a tourist.  She should do the following:"
+          },
+          {
+            "speaker": "Maria",
+            "text": "1.  Have lunch at a restaurant on Cannery Row.  Sit at a table overlooking the water."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Perhaps you'll be able to catch a glimpse of the famous sea otters."
+          },
+          {
+            "speaker": "Maria",
+            "text": "2.  Visit the Monterey Bay Aquarium."
+          },
+          {
+            "speaker": "Maria",
+            "text": "3.  Take the scenic 17 (Seventeen)-Mile Drive."
+          },
+          {
+            "speaker": "Maria",
+            "text": "4.  Drive on Highway 1 down to Big Sur for a splendid view of the rugged California coastline."
+          },
+          {
+            "speaker": "Maria",
+            "text": "5.  On the return drive to Monterey, spend a night at the quaint Lamp Lighter Inn... in beautiful Carmel by the Sea.  Ask for the Hansel and Gretel cottage if you can get it.\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "business_15",
+      "type": "dialogue",
+      "title": "A Business Lunch",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 21,
+      "story_turns": 18,
+      "action_turns": 16,
+      "speakers": [
+        "Alex",
+        "Colleague",
+        "Maria"
+      ],
+      "json_path": "business/15_a_business_lunch.json",
+      "md_path": "business/15_a_business_lunch.md",
+      "slug": "15_a_business_lunch",
+      "pdf_page": 29,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 18,
+        "turns": [
+          {
+            "speaker": "Alex",
+            "text": "How did you know my uncle?"
+          },
+          {
+            "speaker": "Colleague",
+            "text": "Thomas and I founded a small company specializing in fine wines and foods."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "We worked together for about six years."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "He took care of finances, and I handled marketing and sales."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "He was a delight to work with."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I didn't realize that he lived on the West Coast for six years."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "He didn't.  We met in Chicago."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "As the company grew, I moved to California to be closer to our distributors."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "He eventually moved to Atlanta, as you know."
+          },
+          {
+            "speaker": "Alex",
+            "text": "How is the company doing?"
+          },
+          {
+            "speaker": "Colleague",
+            "text": "Very well, thank you."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "When Thomas became ill, he sold his shares of the company."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "So, what brings you to the States?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "My uncle wanted me to see the places in America that he loved."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'll receive an inheritance once I complete this trip and return to Atlanta."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "Interesting.  Before you leave San Francisco, be sure you see the Golden Gate Bridge, Chinatown, and Sausalito."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I've already been to Chinatown.  I was just about to go see the bridge."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Well, thanks for lunch.  It was a pleasure meeting you."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 16,
+        "turns": [
+          {
+            "speaker": "Maria",
+            "text": "How did you know my aunt?"
+          },
+          {
+            "speaker": "Colleague",
+            "text": "Stephanie and I founded a small company specializing in fine wines and foods."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "We worked together for about six years."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "She took care of finances, and I handled marketing and sales.  She was a delight to work with."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I didn't realize that she lived on the West Coast for six years."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "She didn't.  We met in Chicago."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "As the company grew, I moved to California to be closer to our distributors."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "She eventually moved to Atlanta, as you know."
+          },
+          {
+            "speaker": "Maria",
+            "text": "How is the company doing?"
+          },
+          {
+            "speaker": "Colleague",
+            "text": "Very well, thank you.  When Stephanie became ill, she sold her shares of the company."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "So, what brings you to the States?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "My aunt wanted me to see the places in America that she loved."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I'll receive an inheritance once I complete this trip and return to Atlanta."
+          },
+          {
+            "speaker": "Colleague",
+            "text": "Interesting.  Before you leave San Francisco, be sure you see the Golden Gate bridge, Chinatown, and Sausalito."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I've already been to Chinatown.  I was just about to go see the bridge."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Well, thanks for lunch.  It was a pleasure meeting you."
+          }
+        ]
+      }
+    },
+    {
+      "id": "business_16",
+      "type": "dialogue",
+      "title": "Collecting Your Inheritance",
+      "category": "Business",
+      "category_slug": "business",
+      "book_page": 22,
+      "story_turns": 17,
+      "action_turns": 13,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Mr. Young"
+      ],
+      "json_path": "business/16_collecting_your_inheritance.json",
+      "md_path": "business/16_collecting_your_inheritance.md",
+      "slug": "16_collecting_your_inheritance",
+      "pdf_page": 30,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 17,
+        "turns": [
+          {
+            "speaker": "Mr. Young",
+            "text": "Well, how did your trip go?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "It was great.  I had no idea the U.S. was so large."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I thought I would never get back to Atlanta."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Did you follow your uncle's instructions?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I think so.  Here are my receipts and the other items he wanted me to collect."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I think everything is in order."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Yes, I believe you have satisfied the conditions in your uncle's will."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Here's your check."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "You can deposit it once you get home, if you want."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Wow!  I think I'll do that."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'll have a lot of credit card bills waiting for me."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "One thing is for sure, your English has really improved since you arrived."
+          },
+          {
+            "speaker": "Alex",
+            "text": "You're kind.  I think it has, too."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I wonder how I'll keep it up."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "With the money from your inheritance, you'll be able to come back to the U.S. as often as you like, or go anywhere else in the world for that matter."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Have a safe trip home!"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Thank you.  I will be back!"
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 13,
+        "turns": [
+          {
+            "speaker": "Mr. Young",
+            "text": "Well, how did your trip go?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "It was great.  I had no idea the U.S. was so large."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I thought I would never get back to Atlanta."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Did you follow your aunt's instructions?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I think so.  Here are my receipts and the other items she wanted me to collect."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I think everything is in order."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "Yes, I believe you have satisfied the conditions in your aunt's will.  Here's your check."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "You can deposit it once you get home, if you want."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Wow!  I think I'll do that.  I'll have a lot of credit card bills waiting for me."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "One thing is for sure, your English has really improved since you arrived."
+          },
+          {
+            "speaker": "Maria",
+            "text": "You're kind.  I think it has, too.  I wonder how I'll keep it up."
+          },
+          {
+            "speaker": "Mr. Young",
+            "text": "With the money from your inheritance, you'll be able to come back to the U.S. as often as you like, or go anywhere else in the world for that matter.  Have a safe trip home!"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Thank you.  I will be back!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyday_life_17",
+      "type": "dialogue",
+      "title": "Dining Out",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 23,
+      "story_turns": 17,
+      "action_turns": 14,
+      "speakers": [
+        "Alex",
+        "Hostess",
+        "Maria",
+        "Waiter"
+      ],
+      "json_path": "everyday_life/17_dining_out.json",
+      "md_path": "everyday_life/17_dining_out.md",
+      "slug": "17_dining_out",
+      "pdf_page": 31,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 17,
+        "turns": [
+          {
+            "speaker": "Hostess",
+            "text": "Hi, will you be having lunch?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes, but I'm not very hungry."
+          },
+          {
+            "speaker": "Alex",
+            "text": "It's too hot outside."
+          },
+          {
+            "speaker": "Hostess",
+            "text": "I know what you mean.  It's a scorcher today."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'm not used to this kind of weather. I'm glad that everything is air conditioned here."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Hi, my name is Carl and I'll be serving you today."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Can I get you something to drink?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Just water, please, with ice."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Of course.  I'll be back in a moment."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Would you like to hear about our house specials?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I think I'll just have a salad, bread, and a glass of white wine."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "O.K.  What kind of wine?  Our house wine is quite good."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Fine, I'll have a glass of that."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "I'll be right back with your wine."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Would you like some dessert? We have a delicious chocolate cheesecake."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I don't think so.  I'm on a diet."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Just bring the check, please."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Hostess",
+            "text": "Hi, will you be having lunch?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes, but I'm not very hungry.  It's too hot outside."
+          },
+          {
+            "speaker": "Hostess",
+            "text": "I know what you mean.  It's a scorcher today."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I'm not used to this kind of weather.  I'm glad that everything is air conditioned here."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Hi, my name is Carl and I'll be serving you today.  Can I get you something to drink?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Just water, please, with ice."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Of course.  I'll be back in a moment."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Would you like to hear about our house specials?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I think I'll just have a salad, bread, and a glass of white wine."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "O.K.  What kind of wine?  Our house wine is quite good."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Fine, I'll have a glass of that."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "I'll be right back with your wine."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Would you like some dessert?  We have a delicious chocolate cheese cake."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I don't think so.  I'm on a diet.  Just bring the check, please."
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyday_life_18",
+      "type": "dialogue",
+      "title": "At the Movies",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 24,
+      "story_turns": 12,
+      "action_turns": 12,
+      "speakers": [
+        "Alex",
+        "Cashier",
+        "Clerk",
+        "Maria"
+      ],
+      "json_path": "everyday_life/18_at_the_movies.json",
+      "md_path": "everyday_life/18_at_the_movies.md",
+      "slug": "18_at_the_movies",
+      "pdf_page": 32,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 12,
+        "turns": [
+          {
+            "speaker": "Cashier",
+            "text": "How many?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "One ticket please."
+          },
+          {
+            "speaker": "Cashier",
+            "text": "That will be $6.00."
+          },
+          {
+            "speaker": "Clerk",
+            "text": "What can I get for you?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Popcorn, a Coke, and some of those chocolates there."
+          },
+          {
+            "speaker": "Clerk",
+            "text": "You mean Milk Duds?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes, that's right, a box of Milk Duds."
+          },
+          {
+            "speaker": "Clerk",
+            "text": "Do you want Classic Coke, Diet Coke, or Cherry Coke?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Uh... , Classic Coke, I think."
+          },
+          {
+            "speaker": "Clerk",
+            "text": "Would you like butter on your popcorn?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes, thank you."
+          },
+          {
+            "speaker": "Clerk",
+            "text": "Here you go.  That'll be $4.50, please."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 12,
+        "turns": [
+          {
+            "speaker": "Cashier",
+            "text": "How many?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "One ticket please."
+          },
+          {
+            "speaker": "Cashier",
+            "text": "That will be $6.00."
+          },
+          {
+            "speaker": "Clerk",
+            "text": "What can I get for you?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Popcorn, a Coke, and some of those chocolates there."
+          },
+          {
+            "speaker": "Clerk",
+            "text": "You mean Milk Duds?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes, that's right, a box of Milk Duds."
+          },
+          {
+            "speaker": "Clerk",
+            "text": "Do you want Classic Coke, Diet Coke, or Cherry Coke?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Uh... , Classic Coke, I think."
+          },
+          {
+            "speaker": "Clerk",
+            "text": "Would you like butter on your popcorn?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes, thank you."
+          },
+          {
+            "speaker": "Clerk",
+            "text": "Here you go.  That'll be $4.50, please."
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyday_life_19",
+      "type": "dialogue",
+      "title": "Shopping at the Mall",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 25,
+      "story_turns": 16,
+      "action_turns": 14,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Salesperson"
+      ],
+      "json_path": "everyday_life/19_shopping_at_the_mall.json",
+      "md_path": "everyday_life/19_shopping_at_the_mall.md",
+      "slug": "19_shopping_at_the_mall",
+      "pdf_page": 33,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 16,
+        "turns": [
+          {
+            "speaker": "Salesperson",
+            "text": "Are you being helped?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "No, I'm not."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'm looking for gifts for my children, possibly T-shirts."
+          },
+          {
+            "speaker": "Salesperson",
+            "text": "For a girl or a boy?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Both.  I have a son and a daughter."
+          },
+          {
+            "speaker": "Salesperson",
+            "text": "What sizes do you need?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I guess I'll need a large for my son and a medium for my daughter."
+          },
+          {
+            "speaker": "Salesperson",
+            "text": "How about the color?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I think I'll get a light green shirt for my daughter and a navy blue one for my son."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Are they easy to take care of?"
+          },
+          {
+            "speaker": "Salesperson",
+            "text": "Yes, they're machine-washable and shouldn't fade or shrink very much."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Fine, I'll take the two shirts."
+          },
+          {
+            "speaker": "Salesperson",
+            "text": "How about something for your wife?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Not right now.  I'm going to look some more."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Where's the fine jewelry department?"
+          },
+          {
+            "speaker": "Salesperson",
+            "text": "Right over there, to the left."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Salesperson",
+            "text": "Are you being helped?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "No, I'm not.  I'm looking for gifts for my children, possibly T-shirts."
+          },
+          {
+            "speaker": "Salesperson",
+            "text": "For a girl or a boy?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Both.  I have a son and a daughter."
+          },
+          {
+            "speaker": "Salesperson",
+            "text": "What sizes do you need?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I guess I'll need a large for my son and a medium for my daughter."
+          },
+          {
+            "speaker": "Salesperson",
+            "text": "How about the color?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I think I'll get a light green shirt for my daughter and a navy blue one for my son."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Are they easy to take care of?"
+          },
+          {
+            "speaker": "Salesperson",
+            "text": "Yes, they're machine-washable and shouldn't fade or shrink very much."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Fine, I'll take the two shirts."
+          },
+          {
+            "speaker": "Salesperson",
+            "text": "How about something for your husband?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Not right now.  I'm going to look some more.  Where's the fine jewelry department?"
+          },
+          {
+            "speaker": "Salesperson",
+            "text": "Right over there, to the left."
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyday_life_20",
+      "type": "dialogue",
+      "title": "Finding an Apartment",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 26,
+      "story_turns": 14,
+      "action_turns": 14,
+      "speakers": [
+        "1st Manager",
+        "2nd Manager",
+        "Alex",
+        "Maria"
+      ],
+      "json_path": "everyday_life/20_finding_an_apartment.json",
+      "md_path": "everyday_life/20_finding_an_apartment.md",
+      "slug": "20_finding_an_apartment",
+      "pdf_page": 34,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Alex",
+            "text": "Hello, I'm calling about an apartment.  I'd like to rent a furnished, two-bedroom place."
+          },
+          {
+            "speaker": "1st Manager",
+            "text": "We have one furnished apartment left."
+          },
+          {
+            "speaker": "1st Manager",
+            "text": "It's air conditioned and rents for $565 per month."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Are the utilities included?"
+          },
+          {
+            "speaker": "1st Manager",
+            "text": "The water is, but not the gas and electricity."
+          },
+          {
+            "speaker": "Alex",
+            "text": "That's a little more than I wanted to pay.  Thanks anyway."
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "Hello, Breezeway Manor Apartments, how may I help you?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Do you have a furnished, two-bedroom apartment in the $400 range?"
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "Why yes, you're in luck.  One just came open today."
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "It goes for $450 per month, including water."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Is it on the first or second floor?"
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "The first floor.  It's very close to our swimming pool.  Shall I hold it for you?"
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "I'll need one month's rent as a deposit as soon as possible."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes, please do.  I'll be right over."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Maria",
+            "text": "Hello, I'm calling about an apartment.  I'd like to rent a furnished, two-bedroom place."
+          },
+          {
+            "speaker": "1st Manager",
+            "text": "We have one furnished apartment left."
+          },
+          {
+            "speaker": "1st Manager",
+            "text": "It's air conditioned and rents for $575 per month."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Are the utilities included?"
+          },
+          {
+            "speaker": "1st Manager",
+            "text": "The water is, but not the gas and electricity."
+          },
+          {
+            "speaker": "Maria",
+            "text": "That's a little more than I wanted to pay.  Thanks anyway."
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "Hello, Breezeway Manor Apartments, how may I help you?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Do you have a furnished, two-bedroom apartment in the $400 range?"
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "Why yes, you're in luck.  One just came open today."
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "It goes for $450 per month, including water."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Is it on the first or second floor?"
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "The first floor.  It's very close to our swimming pool.  Shall I hold it for you?"
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "I'll need one month's rent as a deposit as soon as possible."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes, please do.  I'll be right over."
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyday_life_21",
+      "type": "dialogue",
+      "title": "Moving Day",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 27,
+      "story_turns": 18,
+      "action_turns": 14,
+      "speakers": [
+        "2nd Manager",
+        "Alex",
+        "Maria"
+      ],
+      "json_path": "everyday_life/21_moving_day.json",
+      "md_path": "everyday_life/21_moving_day.md",
+      "slug": "21_moving_day",
+      "pdf_page": 35,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 18,
+        "turns": [
+          {
+            "speaker": "2nd Manager",
+            "text": "Good morning.  Are you ready to see the apartment?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes.  Let's go inside."
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "We'll start with the kitchen and dining room."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Oh good, a refrigerator and stove."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Is there a dishwasher, too?"
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "It's right over here, next to the sink."
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "There's also a garbage disposal and a trash compactor."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'd like to take a look at the bedrooms and bath."
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "Here are the bedrooms.  They're connected by the bathroom."
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "There's also a half bath off the living room."
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "Which bedroom will you use?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I like the one facing the pool."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'll use the other one for my study."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Can I get a desk and chair for the study?"
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "I'll call the office and see if there are any in storage."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I don't have a car.  Is there a grocery store nearby?"
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "You're in luck.  There's a supermarket down the street.  It's about a ten-minute walk."
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "Let's go back to my office and talk about your lease."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "2nd Manager",
+            "text": "Good morning.  Are you ready to see the apartment?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes.  Let's go inside."
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "We'll start with the kitchen and dining room."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Oh good, a refrigerator and stove.  Is there a dishwasher, too?"
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "It's right over here, next to the sink.  There's also a garbage disposal and a trash compactor."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I'd like to take a look at the bedrooms and bath."
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "Here are the bedrooms.  They're connected by the bathroom.  There's also a half bath off the living room."
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "Which bedroom will you use?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I like the one facing the pool.  I'll use the other one for my study."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Can I get a desk and chair for the study?"
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "I'll call the office and see if there are any in storage."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I don't have a car.  Is there a grocery store nearby?"
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "You're in luck.  There's a supermarket down the street.  It's about a ten-minute walk."
+          },
+          {
+            "speaker": "2nd Manager",
+            "text": "Let's go back to my office and talk about your lease."
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyday_life_22",
+      "type": "dialogue",
+      "title": "Shopping for Groceries",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 28,
+      "story_turns": 15,
+      "action_turns": 14,
+      "speakers": [
+        "Alex",
+        "Baker",
+        "Butcher",
+        "Maria",
+        "Prod. Clerk"
+      ],
+      "json_path": "everyday_life/22_shopping_for_groceries.json",
+      "md_path": "everyday_life/22_shopping_for_groceries.md",
+      "slug": "22_shopping_for_groceries",
+      "pdf_page": 36,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 15,
+        "turns": [
+          {
+            "speaker": "Prod. Clerk",
+            "text": "Good morning.  Can I weigh those for you?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes.  And how much are the tomatoes?"
+          },
+          {
+            "speaker": "Prod. Clerk",
+            "text": "Eighty cents a pound.  How many would you like?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Three will be enough.  I also want this head of lettuce."
+          },
+          {
+            "speaker": "Alex",
+            "text": "How much do I owe you?"
+          },
+          {
+            "speaker": "Prod. Clerk",
+            "text": "Oh, you don't pay here.  You pay at the checkout counter when you leave."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Sorry about that."
+          },
+          {
+            "speaker": "Butcher",
+            "text": "Can I help you?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'd like a chicken, please."
+          },
+          {
+            "speaker": "Butcher",
+            "text": "Would you like it whole or cut up?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "A whole fryer please.  I'll cut it up myself.  Thanks."
+          },
+          {
+            "speaker": "Baker",
+            "text": "Yes, sir?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'd like a loaf of bread, please."
+          },
+          {
+            "speaker": "Baker",
+            "text": "Do you want rye, whole wheat, or white bread?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'll take the rye bread."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Prod. Clerk",
+            "text": "Good morning.  Can I weigh those for you?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes.  And how much are the tomatoes?"
+          },
+          {
+            "speaker": "Prod. Clerk",
+            "text": "Eighty cents a pound.  How many would you like?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Three will be enough.  I also want this head of lettuce.  How much do I owe you?"
+          },
+          {
+            "speaker": "Prod. Clerk",
+            "text": "Oh, you don't pay here.  You pay at the checkout counter when you leave."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Sorry about that."
+          },
+          {
+            "speaker": "Butcher",
+            "text": "Can I help you?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I'd like a chicken, please."
+          },
+          {
+            "speaker": "Butcher",
+            "text": "Would you like it whole or cut up?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "A whole fryer please.  I'll cut it up myself.  Thanks."
+          },
+          {
+            "speaker": "Baker",
+            "text": "Yes, ma'am?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I'd like a loaf of bread, please."
+          },
+          {
+            "speaker": "Baker",
+            "text": "Do you want rye, whole wheat, or white bread?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I'll take the rye bread."
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyday_life_23",
+      "type": "dialogue",
+      "title": "At the Laundry",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 29,
+      "story_turns": 14,
+      "action_turns": 13,
+      "speakers": [
+        "1st Neighbor",
+        "2nd Neighbor",
+        "Alex",
+        "Maria"
+      ],
+      "json_path": "everyday_life/23_at_the_laundry.json",
+      "md_path": "everyday_life/23_at_the_laundry.md",
+      "slug": "23_at_the_laundry",
+      "pdf_page": 37,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Alex",
+            "text": "How does this washing machine work?"
+          },
+          {
+            "speaker": "1st Neighbor",
+            "text": "You have to put four quarters in the slot, then add the detergent."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I don't have any change.  Where can I get some?"
+          },
+          {
+            "speaker": "1st Neighbor",
+            "text": "There's a coin machine over there.  It takes dollar bills."
+          },
+          {
+            "speaker": "2nd Neighbor",
+            "text": "Do you have any detergent?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Oh, no!  I forgot to buy some at the supermarket."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Can I borrow a cup?"
+          },
+          {
+            "speaker": "2nd Neighbor",
+            "text": "Sure.  Take as much as you need."
+          },
+          {
+            "speaker": "1st Neighbor",
+            "text": "I've finished using the dryer, and there's still some time left if you want to dry your clothes."
+          },
+          {
+            "speaker": "Alex",
+            "text": "That's very kind.  Thanks a lot."
+          },
+          {
+            "speaker": "1st Neighbor",
+            "text": "Don't mention it.  Here's my business card if you need anything for yourself or your apartment."
+          },
+          {
+            "speaker": "1st Neighbor",
+            "text": "I manage a department store in the mall."
+          },
+          {
+            "speaker": "1st Neighbor",
+            "text": "We're having a big sale this week.  Why don't you stop by sometime?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Thank you.  I'll try to."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 13,
+        "turns": [
+          {
+            "speaker": "Maria",
+            "text": "How does this washing machine work?"
+          },
+          {
+            "speaker": "1st Neighbor",
+            "text": "You have to put four quarters in the slot, then add the detergent."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I don't have any change.  Where can I get some?"
+          },
+          {
+            "speaker": "1st Neighbor",
+            "text": "There's a coin machine over there.  It takes dollar bills."
+          },
+          {
+            "speaker": "2nd Neighbor",
+            "text": "Do you have any detergent?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Oh, no!  I forgot to buy some at the supermarket.  Can I borrow a cup?"
+          },
+          {
+            "speaker": "2nd Neighbor",
+            "text": "Sure.  Take as much as you need."
+          },
+          {
+            "speaker": "1st Neighbor",
+            "text": "I've finished using the dryer, and there's still some time left if you want to dry your clothes."
+          },
+          {
+            "speaker": "Maria",
+            "text": "That's very kind.  Thanks a lot."
+          },
+          {
+            "speaker": "1st Neighbor",
+            "text": "Don't mention it.  Here's my business card if you need anything for yourself or your apartment."
+          },
+          {
+            "speaker": "1st Neighbor",
+            "text": "I manage a department store in the mall."
+          },
+          {
+            "speaker": "1st Neighbor",
+            "text": "We're having a big sale this week.  Why don't you stop by sometime?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Thank you.  I'll try to."
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyday_life_24",
+      "type": "dialogue",
+      "title": "At the Gas Station",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 30,
+      "story_turns": 13,
+      "action_turns": 9,
+      "speakers": [
+        "Alex",
+        "Attendant",
+        "Maria"
+      ],
+      "json_path": "everyday_life/24_at_the_gas_station.json",
+      "md_path": "everyday_life/24_at_the_gas_station.md",
+      "slug": "24_at_the_gas_station",
+      "pdf_page": 38,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 13,
+        "turns": [
+          {
+            "speaker": "Attendant",
+            "text": "Regular or super unleaded?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Fill it up with regular, please."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Could you also check the oil and the tires?"
+          },
+          {
+            "speaker": "Attendant",
+            "text": "Your oil is a little low.  Shall I put in a quart?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "O.K.  Would you mind cleaning the windshield, too?"
+          },
+          {
+            "speaker": "Attendant",
+            "text": "Sure.  Where are you headed?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "To Washington.  I've got to do some research there."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I know nothing about the city."
+          },
+          {
+            "speaker": "Attendant",
+            "text": "It's a great place  --  lots of good restaurants, museums, and stores."
+          },
+          {
+            "speaker": "Attendant",
+            "text": "How long will you be there?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I'm not sure yet.  Probably several days."
+          },
+          {
+            "speaker": "Attendant",
+            "text": "Have a safe trip!"
+          },
+          {
+            "speaker": "Attendant",
+            "text": "And don't miss the Smithsonian!"
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 9,
+        "turns": [
+          {
+            "speaker": "Attendant",
+            "text": "Regular or super unleaded?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Fill it up with regular, please.  Could you also check the oil and the tires?"
+          },
+          {
+            "speaker": "Attendant",
+            "text": "Your oil is a little low.  Shall I put in a quart?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "O.K.  Would you mind cleaning the windshield, too?"
+          },
+          {
+            "speaker": "Attendant",
+            "text": "Sure.  Where are you headed?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "To Washington.  I've got to do some research there.  I know nothing about the city."
+          },
+          {
+            "speaker": "Attendant",
+            "text": "It's a great place  --  lots of good restaurants, museums, and stores.  How long will you be there?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I'm not sure yet.  Probably several days."
+          },
+          {
+            "speaker": "Attendant",
+            "text": "Have a safe trip!  And don't miss the Smithsonian!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyday_life_25",
+      "type": "dialogue",
+      "title": "Car Trouble",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 31,
+      "story_turns": 14,
+      "action_turns": 12,
+      "speakers": [
+        "Alex",
+        "HP Officer",
+        "Maria"
+      ],
+      "json_path": "everyday_life/25_car_trouble.json",
+      "md_path": "everyday_life/25_car_trouble.md",
+      "slug": "25_car_trouble",
+      "pdf_page": 39,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Alex",
+            "text": "I don't know what's wrong.  It's a rental car."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Maybe I should call the emergency number of the agency."
+          },
+          {
+            "speaker": "HP Officer",
+            "text": "Can I give you a lift to the service station at the next exit?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes, if you don't mind.  I think I'll call the rental agency there."
+          },
+          {
+            "speaker": "HP Officer",
+            "text": "I'm glad to help.  It's part of the job."
+          },
+          {
+            "speaker": "HP Officer",
+            "text": "You're not from around here are you?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "No, I'm not an American.  I'm visiting the U.S. for the first time."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I've been to Atlanta, Georgia, and now I'm on my way to your nation's capital."
+          },
+          {
+            "speaker": "HP Officer",
+            "text": "You mean Washington?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "That's right."
+          },
+          {
+            "speaker": "HP Officer",
+            "text": "I've never been there."
+          },
+          {
+            "speaker": "HP Officer",
+            "text": "I'd like to go there one day.  They say it's a lovely city."
+          },
+          {
+            "speaker": "HP Officer",
+            "text": "Hope the rest of your trip goes well!"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Thank you.  You've been very helpful."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 12,
+        "turns": [
+          {
+            "speaker": "Maria",
+            "text": "I don't know what's wrong.  It's a rental car.  Maybe I should call the emergency number of the agency."
+          },
+          {
+            "speaker": "HP Officer",
+            "text": "Can I give you a lift to the service station at the next exit?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes, if you don't mind.  I think I'll call the rental agency there."
+          },
+          {
+            "speaker": "HP Officer",
+            "text": "I'm glad to help.  It's part of the job."
+          },
+          {
+            "speaker": "HP Officer",
+            "text": "You're not from around here are you?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "No, I'm not an American.  I'm visiting the U.S. for the first time."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I've been to Atlanta, Georgia, and now I'm on my way to your nation's capital."
+          },
+          {
+            "speaker": "HP Officer",
+            "text": "You mean Washington?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "That's right."
+          },
+          {
+            "speaker": "HP Officer",
+            "text": "I've never been there.  I'd like to go there one day.  They say it's a lovely city."
+          },
+          {
+            "speaker": "HP Officer",
+            "text": "Hope the rest of your trip goes well!"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Thank you.  You've been very helpful."
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyday_life_26",
+      "type": "dialogue",
+      "title": "A Fender Bender in Chicago",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 32,
+      "story_turns": 15,
+      "action_turns": 12,
+      "speakers": [
+        "1st Motorist",
+        "2nd Motorist",
+        "Alex",
+        "Maria",
+        "Officer"
+      ],
+      "json_path": "everyday_life/26_a_fender_bender_in_chicago.json",
+      "md_path": "everyday_life/26_a_fender_bender_in_chicago.md",
+      "slug": "26_a_fender_bender_in_chicago",
+      "pdf_page": 40,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 15,
+        "turns": [
+          {
+            "speaker": "1st Motorist",
+            "text": "What the hell do you think you're doing?"
+          },
+          {
+            "speaker": "2nd Motorist",
+            "text": "Sorry, I didn't see your turn signal until it was too late to stop."
+          },
+          {
+            "speaker": "1st Motorist",
+            "text": "Hey, did you see what happened?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes, I think so.  Why?"
+          },
+          {
+            "speaker": "1st Motorist",
+            "text": "I'm going to call the police.  You can tell them what you saw."
+          },
+          {
+            "speaker": "1st Motorist",
+            "text": "This jerk ran right in to me."
+          },
+          {
+            "speaker": "1st Motorist",
+            "text": "Look at my bumper!  It'll cost $1,000 to fix."
+          },
+          {
+            "speaker": "2nd Motorist",
+            "text": "Calm down.  It was just one of those things.  I have insurance."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I really don't want to get involved.  I'm from out of town."
+          },
+          {
+            "speaker": "Officer",
+            "text": "You're a witness, right?"
+          },
+          {
+            "speaker": "Officer",
+            "text": "Can I have your name, address, and phone number?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes, I saw what happened."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Here's my passport.  I'm not an American citizen."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I've come to Chicago on business."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Here's a contact number if you need to get in touch."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 12,
+        "turns": [
+          {
+            "speaker": "1st Motorist",
+            "text": "What the hell do you think you're doing?"
+          },
+          {
+            "speaker": "2nd Motorist",
+            "text": "Sorry, I didn't see your turn signal until it was too late to stop."
+          },
+          {
+            "speaker": "1st Motorist",
+            "text": "Hey, did you see what happened?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes, I think so.  Why?"
+          },
+          {
+            "speaker": "1st Motorist",
+            "text": "I'm going to call the police.  You can tell them what you saw.  This jerk ran right in to me."
+          },
+          {
+            "speaker": "1st Motorist",
+            "text": "Look at my bumper!  It'll cost $1,000 to fix."
+          },
+          {
+            "speaker": "2nd Motorist",
+            "text": "Calm down.  It was just one of those things.  I have insurance."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I really don't want to get involved.  I'm from out of town."
+          },
+          {
+            "speaker": "Officer",
+            "text": "You're a witness, right?  Can I have your name, address, and phone number?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes, I saw what happened.  Here's my passport.  I'm not an American citizen."
+          },
+          {
+            "speaker": "Maria",
+            "text": "I've come to Chicago on business."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Here's a contact number if you need to get in touch."
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyday_life_27",
+      "type": "dialogue",
+      "title": "A Household Emergency",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 33,
+      "story_turns": 14,
+      "action_turns": 10,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Plumber"
+      ],
+      "json_path": "everyday_life/27_a_household_emergency.json",
+      "md_path": "everyday_life/27_a_household_emergency.md",
+      "slug": "27_a_household_emergency",
+      "pdf_page": 41,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Plumber",
+            "text": "What seems to be the trouble?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Look, there's an inch of water on the floor.  What a mess!"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Can you fix it?"
+          },
+          {
+            "speaker": "Plumber",
+            "text": "No sweat."
+          },
+          {
+            "speaker": "Plumber",
+            "text": "Where's the main water valve?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "The what?"
+          },
+          {
+            "speaker": "Plumber",
+            "text": "Do you know where I can cut off the water?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I think it's in the closet."
+          },
+          {
+            "speaker": "Alex",
+            "text": "What shall I do about all the water on the floor?"
+          },
+          {
+            "speaker": "Plumber",
+            "text": "Tell the manager to call a carpet cleaning service."
+          },
+          {
+            "speaker": "Alex",
+            "text": "How much is this going to cost?"
+          },
+          {
+            "speaker": "Plumber",
+            "text": "I'm pretty sure the apartment owners will cover it, Plumber as long as you didn't cause the problem yourself."
+          },
+          {
+            "speaker": "Alex",
+            "text": "How could I?  I've been out of town for weeks."
+          },
+          {
+            "speaker": "Alex",
+            "text": "What a way to end my trip!"
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 10,
+        "turns": [
+          {
+            "speaker": "Plumber",
+            "text": "What seems to be the trouble?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Look, there's an inch of water on the floor.  What a mess!  Can you fix it?"
+          },
+          {
+            "speaker": "Plumber",
+            "text": "No sweat.  Where's the main water valve?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "The what?"
+          },
+          {
+            "speaker": "Plumber",
+            "text": "Do you know where I can cut off the water?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I think it's in the closet.  What shall I do about all the water on the floor?"
+          },
+          {
+            "speaker": "Plumber",
+            "text": "Tell the manager to call a carpet cleaning service."
+          },
+          {
+            "speaker": "Maria",
+            "text": "How much is this going to cost?"
+          },
+          {
+            "speaker": "Plumber",
+            "text": "I'm pretty sure the apartment owners will cover it, Plumber as long as you didn't cause the problem yourself."
+          },
+          {
+            "speaker": "Maria",
+            "text": "How could I?  I've been out of town for weeks.  What a way to end my trip!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyday_life_28",
+      "type": "dialogue",
+      "title": "Under the Weather",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 34,
+      "story_turns": 13,
+      "action_turns": 10,
+      "speakers": [
+        "Alex",
+        "Maria",
+        "Nurse"
+      ],
+      "json_path": "everyday_life/28_under_the_weather.json",
+      "md_path": "everyday_life/28_under_the_weather.md",
+      "slug": "28_under_the_weather",
+      "pdf_page": 42,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 13,
+        "turns": [
+          {
+            "speaker": "Nurse",
+            "text": "What seems to be the trouble?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I feel terrible.  I have a fever and chills."
+          },
+          {
+            "speaker": "Nurse",
+            "text": "What's your temperature?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "102 degrees."
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Have you taken anything for it?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Just some aspirin."
+          },
+          {
+            "speaker": "Alex",
+            "text": "What should I do?"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "I think you better see one of our doctors."
+          },
+          {
+            "speaker": "Nurse",
+            "text": "You probably have an infection."
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Can you come right now?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Yes, I'm on my way."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I don't have any medical insurance.  Is that all right?"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Don't worry.  Our business office takes cash, personal checks, or credit cards."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 10,
+        "turns": [
+          {
+            "speaker": "Nurse",
+            "text": "What seems to be the trouble?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I feel terrible.  I have a fever and chills."
+          },
+          {
+            "speaker": "Nurse",
+            "text": "What's your temperature?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "102 degrees."
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Have you taken anything for it?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Just some aspirin.  What should I do?"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "I think you better see one of our doctors.  You probably have an infection."
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Can you come right now?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Yes, I'm on my way.  I don't have any medical insurance.  Is that all right?"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Don't worry.  Our business office takes cash, personal checks, or credit cards."
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyday_life_29",
+      "type": "dialogue",
+      "title": "At the Doctor's Office",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 35,
+      "story_turns": 14,
+      "action_turns": 11,
+      "speakers": [
+        "Alex",
+        "Doctor",
+        "Maria"
+      ],
+      "json_path": "everyday_life/29_at_the_doctors_office.json",
+      "md_path": "everyday_life/29_at_the_doctors_office.md",
+      "slug": "29_at_the_doctors_office",
+      "pdf_page": 43,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 14,
+        "turns": [
+          {
+            "speaker": "Doctor",
+            "text": "How are you today?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Not so good.  I think I have the flu or something."
+          },
+          {
+            "speaker": "Doctor",
+            "text": "What are your symptoms?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I have a fever, chills, and a sore throat."
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Let's take a look.  Open wide."
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Hmm, your throat is pretty red."
+          },
+          {
+            "speaker": "Doctor",
+            "text": "How long have you had a fever?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "Since last night.  It comes and goes.  What's wrong with me?"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "You have some sort of bacterial infection."
+          },
+          {
+            "speaker": "Doctor",
+            "text": "I'm going to write you a prescription."
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Take it to any drugstore, and they'll give you some pills that you'll need to take for five days."
+          },
+          {
+            "speaker": "Doctor",
+            "text": "You should be completely well by then."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Thanks.  I sure wish I felt better."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I guess I'll go home and rest."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 11,
+        "turns": [
+          {
+            "speaker": "Doctor",
+            "text": "How are you today?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Not so good.  I think I have the flu or something."
+          },
+          {
+            "speaker": "Doctor",
+            "text": "What are your symptoms?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I have a fever, chills, and a sore throat."
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Let's take a look.  Open wide."
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Hmm, your throat is pretty red.  How long have you had a fever?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "Since last night.  It comes and goes.  What's wrong with me?"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "You have some sort of bacterial infection.  I'm going to write you a prescription."
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Take it to any drugstore, and they'll give you some pills that you'll need to take for five days."
+          },
+          {
+            "speaker": "Doctor",
+            "text": "You should be completely well by then."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Thanks.  I sure wish I felt better.  I guess I'll go home and rest."
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyday_life_30",
+      "type": "dialogue",
+      "title": "At the Dentist's Office",
+      "category": "Everyday Life",
+      "category_slug": "everyday_life",
+      "book_page": 36,
+      "story_turns": 16,
+      "action_turns": 12,
+      "speakers": [
+        "Alex",
+        "Dentist",
+        "Maria"
+      ],
+      "json_path": "everyday_life/30_at_the_dentists_office.json",
+      "md_path": "everyday_life/30_at_the_dentists_office.md",
+      "slug": "30_at_the_dentists_office",
+      "pdf_page": 44,
+      "story": {
+        "protagonist": "Alex",
+        "turn_count": 16,
+        "turns": [
+          {
+            "speaker": "Dentist",
+            "text": "My assistant said you have a toothache."
+          },
+          {
+            "speaker": "Dentist",
+            "text": "How long have you had it?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "For about twenty-four hours."
+          },
+          {
+            "speaker": "Alex",
+            "text": "I've had trouble with this tooth before."
+          },
+          {
+            "speaker": "Alex",
+            "text": "My dentist at home said that it would eventually have to be removed."
+          },
+          {
+            "speaker": "Dentist",
+            "text": "Let me take a closer look."
+          },
+          {
+            "speaker": "Dentist",
+            "text": "Hmm...  I concur with your dentist.  The tooth has to come out."
+          },
+          {
+            "speaker": "Alex",
+            "text": "Will it hurt?"
+          },
+          {
+            "speaker": "Dentist",
+            "text": "Not too much.  I'll give you some Novocaine to make the tooth numb."
+          },
+          {
+            "speaker": "Alex",
+            "text": "When will you remove it?"
+          },
+          {
+            "speaker": "Dentist",
+            "text": "It should come out right now."
+          },
+          {
+            "speaker": "Alex",
+            "text": "All right.  Go ahead."
+          },
+          {
+            "speaker": "Alex",
+            "text": "What a way to end my stay in the U.S.!"
+          },
+          {
+            "speaker": "Dentist",
+            "text": "When are you leaving?"
+          },
+          {
+            "speaker": "Alex",
+            "text": "I have to see an attorney in the morning."
+          },
+          {
+            "speaker": "Alex",
+            "text": "My flight home is late tomorrow afternoon  --  around 6 p.m."
+          }
+        ]
+      },
+      "action": {
+        "protagonist": "Maria",
+        "turn_count": 12,
+        "turns": [
+          {
+            "speaker": "Dentist",
+            "text": "My assistant said you have a toothache.  How long have you had it?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "For about twenty-four hours.  I've had trouble with this tooth before."
+          },
+          {
+            "speaker": "Maria",
+            "text": "My dentist at home said that it would eventually have to be removed."
+          },
+          {
+            "speaker": "Dentist",
+            "text": "Let me take a closer look."
+          },
+          {
+            "speaker": "Dentist",
+            "text": "Hmm...  I concur with your dentist.  The tooth has to come out."
+          },
+          {
+            "speaker": "Maria",
+            "text": "Will it hurt?"
+          },
+          {
+            "speaker": "Dentist",
+            "text": "Not too much.  I'll give you some Novocaine to make the tooth numb."
+          },
+          {
+            "speaker": "Maria",
+            "text": "When will you remove it?"
+          },
+          {
+            "speaker": "Dentist",
+            "text": "It should come out right now."
+          },
+          {
+            "speaker": "Maria",
+            "text": "All right.  Go ahead.  What a way to end my stay in the U.S.!"
+          },
+          {
+            "speaker": "Dentist",
+            "text": "When are you leaving?"
+          },
+          {
+            "speaker": "Maria",
+            "text": "I have to see an attorney in the morning.  My flight home is late tomorrow afternoon  -- around 6 p.m."
+          }
+        ]
+      }
+    }
+  ]
+}

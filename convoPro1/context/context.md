@@ -185,4 +185,59 @@ python "c:\Users\toufi\OneDrive\Documents\Github Files\sideworks\convoPro1\extra
 
 ---
 
+## 7. Web Application Architecture & Implementation
+
+A full-stack, responsive English conversation practice web application has been built in `convoPro1` to provide learners with an interactive, pedagogical practice environment.
+
+### 7.1 Tech Stack
+- **Framework**: Next.js 14 (App Router) + React 18.
+- **Styling**: Pure Vanilla CSS with a responsive design token system, dark slate aesthetic, glassmorphic surfaces, and Google Fonts (`Outfit` & `Inter`).
+- **Database**: MongoDB (via Mongoose) with dual-layer fallback (offline guest `localStorage` + cloud MongoDB synchronization).
+- **Authentication**: Stateless JSON Web Tokens (JWT) stored in HTTP-only cookies and Authorization headers, with bcrypt password hashing.
+- **Speech & Pronunciation**: Native browser Web Speech API (`window.speechSynthesis`) for turn-by-turn and full dialogue pronunciation playback.
+
+### 7.2 Core Learning & Review Loops
+1. **Interactive Conversation Flashcards**:
+   - Renders dialogue turns between protagonist and interlocutor.
+   - Dual-track toggle: Alex (Story Mode) vs. Maria (Action Mode).
+   - Roleplay practice mode: Hides protagonist lines so learners can practice speaking aloud before clicking to reveal.
+   - Categorized Basic Phrases modules with instant pronunciation buttons.
+2. **"I have Done" Flow**:
+   - Marks conversation card as completed.
+   - Triggers celebratory confetti micro-interaction.
+   - Moves card from the active practice deck into the **Done Section**.
+   - Dynamically recalculates the **Universal Progress Bar**.
+   - Shuffles and presents the next uncompleted conversation card.
+3. **"Send me again" Flow**:
+   - Re-queues the current conversation card into the active practice pool.
+   - Guarantees the conversation will reappear randomly in future practice sessions like other cards.
+   - Smoothly slides to the next available conversation card.
+4. **"Done Section"**:
+   - Dedicated view showcasing all completed conversations.
+   - Provides quick review and pronunciation playback.
+   - Features **"Move back to Practice"** button on every completed card to return it to the active pool and dynamically decrement the progress bar.
+5. **Universal Progress Bar**:
+   - Prominently anchored across the application.
+   - Live metrics: Percentage completed (`%`), Completed count, Left to practice count, Total modules (`35`).
+   - Breakdown chips for Travel, Business, Everyday Life, and Basic Phrases.
+
+### 7.3 Data Schemas & API Endpoints
+- **User Schema (`models/User.js`)**: `email`, `username`, `password` (bcrypt hash), `createdAt`.
+- **Progress Schema (`models/Progress.js`)**: `userId`, `doneCardIds` (array), `sendAgainIds` (array), `completedAtMap`, `lastActiveCardId`.
+- **API Routes**:
+  - `GET /api/conversations`: Returns all 35 modules, category counts, and metadata.
+  - `POST /api/auth/register`: Signs up user, merges guest progress.
+  - `POST /api/auth/login`: Authenticates user, issues JWT cookie.
+  - `GET /api/auth/me`: Verifies active session and fetches cloud progress.
+  - `POST /api/auth/logout`: Clears JWT cookie.
+  - `GET /api/progress`: Fetches current user progress.
+  - `POST /api/progress`: Automatically saves updated card completion states to MongoDB.
+
+### 7.4 Environment Configuration (`.env.example`)
+- `MONGODB_URI`: MongoDB connection string.
+- `JWT_SECRET`: Secret key for JWT signing.
+- `PORT`: Server port (default 3000).
+
+---
+
 Next AI: When you read this context.md file, update this md file with your latest context, progress, and architectural decisions.
