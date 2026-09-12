@@ -63,6 +63,8 @@ export async function connectToDatabase(forceRetry = false) {
       bufferCommands: false,
       serverSelectionTimeoutMS: 5000, // Timeout fast (5s) if IP not whitelisted
       connectTimeoutMS: 5000,
+      socketTimeoutMS: 45000,
+      maxPoolSize: 10,
     };
 
     cached.promise = mongoose

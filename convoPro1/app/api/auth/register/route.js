@@ -4,45 +4,81 @@ import connectToDatabase, { isMongoConfigured } from '@/lib/mongodb';
 import User from '@/models/User';
 import Progress from '@/models/Progress';
 import { signToken } from '@/lib/auth';
+import { validateEmail, validatePassword, validateUsername, validateCardIds } from '@/lib/validators';
+import { rateLimit } from '@/lib/rateLimit';
+
+export const dynamic = 'force-dynamic';
 
 export async function POST(request) {
   try {
-    const body = await request.json();
-    const { email, username, password, guestProgress } = body;
-
-    if (!email || !username || !password) {
+    // 1. Rate Limiting (10 registration attempts per minute per IP)
+    const { limited, remaining } = rateLimit(request, { limit: 10, windowSecs: 60 });
+    if (limited) {
       return NextResponse.json(
-        { success: false, message: 'Please provide all required fields (username, email, password).' },
-        { status: 400 }
+        { success: false, message: 'Too many registration attempts. Please try again in a few moments.' },
+        {
+          status: 429,
+          headers: {
+            'Retry-After': '60',
+            'X-RateLimit-Remaining': '0',
+          },
+        }
       );
     }
 
-    if (password.length < 6) {
+    const body = await request.json().catch(() => ({}));
+    const { email, username, password, guestProgress, website_hp } = body;
+
+    // 2. Client-side Bot Protection Honeypot
+    // If hidden 'website_hp' field is filled, an automated bot filled it
+    if (website_hp) {
+      console.warn('[Security] Bot registration attempt intercepted via honeypot.');
+      // Return synthetic success to deceive the automated bot without creating an account
       return NextResponse.json(
-        { success: false, message: 'Password must be at least 6 characters.' },
-        { status: 400 }
+        { success: true, message: 'Registration received.' },
+        { status: 200 }
       );
     }
 
-    // Check if MongoDB is connected
+    // 3. Strict Input Validation & Sanitization
+    const emailCheck = validateEmail(email);
+    if (!emailCheck.valid) {
+      return NextResponse.json({ success: false, message: emailCheck.message }, { status: 400 });
+    }
+
+    const usernameCheck = validateUsername(username);
+    if (!usernameCheck.valid) {
+      return NextResponse.json({ success: false, message: usernameCheck.message }, { status: 400 });
+    }
+
+    const passwordCheck = validatePassword(password);
+    if (!passwordCheck.valid) {
+      return NextResponse.json({ success: false, message: passwordCheck.message }, { status: 400 });
+    }
+
+    const cleanEmail = emailCheck.value;
+    const cleanUsername = usernameCheck.value;
+    const cleanGuestDone = validateCardIds(guestProgress?.doneCardIds);
+    const cleanGuestSendAgain = validateCardIds(guestProgress?.sendAgainIds);
+
+    // 4. Local / Offline mode when MongoDB URI is not configured
     const isConfigured = isMongoConfigured();
     if (!isConfigured) {
-      // Local/offline demo mode when MONGODB_URI is not set
       const demoUser = {
         id: 'local_demo_' + Date.now(),
-        email: email.toLowerCase(),
-        username,
+        email: cleanEmail,
+        username: cleanUsername,
         isLocalFallback: true,
       };
       const token = signToken(demoUser);
 
       const response = NextResponse.json({
         success: true,
-        message: 'Registered in local/offline mode (MongoDB URI not set in .env yet).',
+        message: 'Registered in local/offline mode.',
         user: demoUser,
         progress: {
-          doneCardIds: guestProgress?.doneCardIds || [],
-          sendAgainIds: guestProgress?.sendAgainIds || [],
+          doneCardIds: cleanGuestDone,
+          sendAgainIds: cleanGuestSendAgain,
         },
       });
 
@@ -57,6 +93,7 @@ export async function POST(request) {
       return response;
     }
 
+    // 5. Connect to MongoDB Atlas
     const conn = await connectToDatabase();
     if (!conn) {
       return NextResponse.json(
@@ -69,7 +106,8 @@ export async function POST(request) {
       );
     }
 
-    const existingUser = await User.findOne({ email: email.toLowerCase() });
+    // Check duplicate user (case-insensitive)
+    const existingUser = await User.findOne({ email: cleanEmail }).select('_id');
     if (existingUser) {
       return NextResponse.json(
         { success: false, message: 'An account with this email already exists. Please log in.' },
@@ -77,23 +115,26 @@ export async function POST(request) {
       );
     }
 
-    const salt = await bcrypt.genSalt(10);
-    const hashedPassword = await bcrypt.hash(password, salt);
+    // 6. Secure Password Hashing (12 rounds)
+    const salt = await bcrypt.genSalt(12);
+    const hashedPassword = await bcrypt.hash(passwordCheck.value, salt);
 
+    // 7. Store document (enforces strict schema validation)
     const newUser = await User.create({
-      email: email.toLowerCase(),
-      username,
+      email: cleanEmail,
+      username: cleanUsername,
       password: hashedPassword,
     });
 
-    // Initialize or migrate guest progress
+    // Initialize progress record for user
     const initialProgress = await Progress.create({
       userId: newUser._id,
-      doneCardIds: guestProgress?.doneCardIds || [],
-      sendAgainIds: guestProgress?.sendAgainIds || [],
-      lastActiveCardId: guestProgress?.lastActiveCardId || null,
+      doneCardIds: cleanGuestDone,
+      sendAgainIds: cleanGuestSendAgain,
+      lastActiveCardId: null,
     });
 
+    // 8. Trim API Response Projection (Only expose safe fields)
     const userPayload = {
       id: newUser._id.toString(),
       email: newUser.email,
@@ -107,11 +148,12 @@ export async function POST(request) {
       message: 'Account registered successfully.',
       user: userPayload,
       progress: {
-        doneCardIds: initialProgress.doneCardIds,
-        sendAgainIds: initialProgress.sendAgainIds,
+        doneCardIds: initialProgress.doneCardIds || [],
+        sendAgainIds: initialProgress.sendAgainIds || [],
       },
     });
 
+    // 9. HTTP-Only, Secure Cookie
     response.cookies.set('convopro_token', token, {
       httpOnly: true,
       secure: process.env.NODE_ENV === 'production',
@@ -122,9 +164,9 @@ export async function POST(request) {
 
     return response;
   } catch (error) {
-    console.error('Register error:', error);
+    console.error('[Register Security] Error during registration:', error.message);
     return NextResponse.json(
-      { success: false, message: error.message || 'Server error during registration.' },
+      { success: false, message: 'Server error during registration.' },
       { status: 500 }
     );
   }

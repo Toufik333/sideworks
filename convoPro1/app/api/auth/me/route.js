@@ -8,25 +8,39 @@ export const dynamic = 'force-dynamic';
 export async function GET(request) {
   try {
     const authUser = getAuthUserFromRequest(request);
-    if (!authUser) {
+    if (!authUser || !authUser.id) {
       return NextResponse.json({ success: false, user: null }, { status: 401 });
     }
+
+    const cleanUser = {
+      id: authUser.id,
+      email: authUser.email,
+      username: authUser.username,
+    };
 
     if (authUser.isLocalFallback || !isMongoConfigured()) {
       return NextResponse.json({
         success: true,
-        user: authUser,
-        progress: null, // Will use client local storage
+        user: cleanUser,
+        progress: null,
       });
     }
 
-    await connectToDatabase();
+    const conn = await connectToDatabase();
+    if (!conn) {
+      return NextResponse.json({
+        success: true,
+        user: cleanUser,
+        progress: null,
+        dbOffline: true,
+      });
+    }
 
-    const progress = await Progress.findOne({ userId: authUser.id });
+    const progress = await Progress.findOne({ userId: authUser.id }).select('doneCardIds sendAgainIds lastActiveCardId');
 
     return NextResponse.json({
       success: true,
-      user: authUser,
+      user: cleanUser,
       progress: progress
         ? {
             doneCardIds: progress.doneCardIds || [],
@@ -36,7 +50,7 @@ export async function GET(request) {
         : { doneCardIds: [], sendAgainIds: [] },
     });
   } catch (error) {
-    console.error('Me endpoint error:', error);
+    console.error('[Auth /me] Error:', error.message);
     return NextResponse.json(
       { success: false, message: 'Failed to verify session' },
       { status: 500 }

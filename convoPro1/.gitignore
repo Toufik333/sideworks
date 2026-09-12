@@ -1,8 +1,36 @@
+# Dependencies
 node_modules/
+/.pnp
+.pnp.js
+
+# Next.js production build output
 .next/
+out/
+
+# Environment and secrets (NEVER commit these!)
 .env
-.env.local
 .env*.local
-*.log
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+*.cert
+*.crt
+
+# Debug logs
 npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS & Editor files
 .DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.idea/
+.vscode/

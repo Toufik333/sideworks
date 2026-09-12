@@ -1,0 +1,155 @@
+{
+  "$comment": "MongoDB Atlas Data Access Rules, Role-Based Access Control (RBAC), and JSON Schema Validation for ConvoPro1",
+  "atlasAppServicesConfig": {
+    "authProviders": {
+      "localUserpass": {
+        "name": "local-userpass",
+        "type": "local-userpass",
+        "disabled": false,
+        "config": {
+          "autoConfirm": true,
+          "resetPasswordUrl": "https://convopro.app/auth/reset-password",
+          "runConfirmationFunction": false
+        }
+      }
+    },
+    "dataAccessRules": {
+      "convopro.users": {
+        "roles": [
+          {
+            "name": "owner-only-user-access",
+            "apply_when": {
+              "_id": "%%user.id"
+            },
+            "insert": true,
+            "read": {
+              "_id": true,
+              "email": true,
+              "username": true,
+              "createdAt": true,
+              "updatedAt": true
+            },
+            "write": {
+              "username": true
+            },
+            "fields": {
+              "password": {
+                "read": false,
+                "write": false
+              }
+            }
+          }
+        ]
+      },
+      "convopro.progress": {
+        "roles": [
+          {
+            "name": "owner-only-progress-access",
+            "apply_when": {
+              "userId": "%%user.id"
+            },
+            "insert": true,
+            "delete": false,
+            "read": true,
+            "write": true,
+            "fields": {
+              "userId": {
+                "write": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "databaseSchemaValidation": {
+    "users": {
+      "$jsonSchema": {
+        "bsonType": "object",
+        "required": ["email", "username", "password"],
+        "additionalProperties": false,
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "email": {
+            "bsonType": "string",
+            "pattern": "^[a-zA-Z0-9._%+\\-]+@[a-zA-Z0-9.\\-]+\\.[a-zA-Z]{2,}$",
+            "description": "Must be a valid email address"
+          },
+          "username": {
+            "bsonType": "string",
+            "minLength": 2,
+            "maxLength": 50,
+            "description": "Must be a string between 2 and 50 characters"
+          },
+          "password": {
+            "bsonType": "string",
+            "minLength": 60,
+            "maxLength": 60,
+            "description": "Must be a 60-character bcrypt hash"
+          },
+          "createdAt": {
+            "bsonType": "date"
+          },
+          "updatedAt": {
+            "bsonType": "date"
+          }
+        }
+      }
+    },
+    "progress": {
+      "$jsonSchema": {
+        "bsonType": "object",
+        "required": ["userId"],
+        "additionalProperties": false,
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "userId": {
+            "bsonType": "objectId",
+            "description": "Reference to the owner User document"
+          },
+          "doneCardIds": {
+            "bsonType": "array",
+            "items": {
+              "bsonType": "string",
+              "maxLength": 100
+            },
+            "description": "Array of completed conversation card IDs"
+          },
+          "sendAgainIds": {
+            "bsonType": "array",
+            "items": {
+              "bsonType": "string",
+              "maxLength": 100
+            },
+            "description": "Array of conversation card IDs marked for re-practice"
+          },
+          "sendAgainStats": {
+            "bsonType": "object"
+          },
+          "lastActiveCardId": {
+            "bsonType": ["string", "null"],
+            "maxLength": 100
+          },
+          "completedAtMap": {
+            "bsonType": "object"
+          },
+          "createdAt": {
+            "bsonType": "date"
+          },
+          "updatedAt": {
+            "bsonType": "date"
+          }
+        }
+      }
+    }
+  },
+  "encryptionAndTransitGuarantees": {
+    "inTransit": "TLS 1.3 enforced via mongodb+srv:// connection URI and Atlas project settings",
+    "atRest": "AES-256 enabled automatically by MongoDB Atlas storage engine",
+    "networkIsolation": "MongoDB Atlas Network Access restricted to specific IP addresses or AWS/GCP VPC Peering"
+  }
+}

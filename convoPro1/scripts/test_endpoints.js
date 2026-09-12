@@ -73,11 +73,12 @@ async function runTests() {
   console.log(`[PASS] DB Status API: connected = ${dbCheckData.connected}, status = ${dbCheckData.status}`);
   console.log(`[PASS] DB Message: ${dbCheckData.message}`);
 
-  // Test 3: Auth Register (Local fallback mode since MONGODB_URI is not set yet)
+  // Test 3: Auth Register
+  const testEmail = `testlearner_${Date.now()}@example.com`;
   const reg = await post('http://localhost:3000/api/auth/register', {
-    email: 'testlearner@example.com',
+    email: testEmail,
     username: 'TestLearner',
-    password: 'password123',
+    password: 'Password123!',
     guestProgress: {
       doneCardIds: ['travel_01'],
       sendAgainIds: ['travel_02'],
@@ -89,8 +90,8 @@ async function runTests() {
 
   // Test 4: Auth Login
   const login = await post('http://localhost:3000/api/auth/login', {
-    email: 'testlearner@example.com',
-    password: 'password123',
+    email: testEmail,
+    password: 'Password123!',
   });
   console.log(`[PASS] Auth Login Response:`, login.data.message);
   console.log(`[PASS] User verified:`, login.data.user?.email);
